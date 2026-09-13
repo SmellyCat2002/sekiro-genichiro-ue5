@@ -1,0 +1,904 @@
+{
+  "scripts": [
+    {
+      "file": "decompiled_verified\\characters\\710000_battle.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\characters\\710000_logic.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\characters\\710300_battle.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\characters\\710300_logic.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\characters\\711000_battle.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\characters\\711000_logic.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\characters\\711300_battle.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\characters\\711300_logic.lua",
+      "group": "characters",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\000100_platoon.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\000110_platoon.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\000120_platoon.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\000130_platoon.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\000140_platoon.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\000150_platoon.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\000160_platoon.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\001540_logic.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\010000_logic.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\011000_battle.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\011000_logic.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\011001_logic.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\014000_battle.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\after_attack_act.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\ai_define.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": true,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\approach_lifeSuccess.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\approach_on_failed_path.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\approach_setting_direction.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\approach_target.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\approach_target_parallelMov.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\attack3.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\attack_endure.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\attack_immediate_action.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\attack_non_cancel.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\attack_stab_counter.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\attack_tunable_spin.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\back_to_home_on_failed_path.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\back_to_home_with_parry.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\call_team.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\clear_target.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\combo_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\combo_attack_success_angle180.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\combo_attack_tunable_spin.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\combo_final.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\combo_repeat.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\combo_repeat_success_angle180.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\combo_tunable_success_angle180.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\come_down.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_battle_func.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_enemy.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_enemy_function.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_func.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_func2.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_func_FDP.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_func_NTC.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_logic_func.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\common_platoon_func.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\continue_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\continue_keepdist.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\door_act.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_chain_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_common_SubGoal.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_derive_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_flexible_approach.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_handy_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_keepdist.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\enemy_multi_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\event_list.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": true,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\fall.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\flexible_sideway.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\gaurd_break_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\gaurd_break_tunable.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\goal_list.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": true,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\guard_break_combo.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\if.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\keep_dist_yaxis.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\kugutsu_act.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\ladder_act.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\landing.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\Leave_lifeSuccess.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\logic_list.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": true,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\move_movepoint_air.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\move_to_point.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\non_battle_act.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\nonspinning_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\nonspinning_combo_attack.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\nonspinning_combo_final.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\nonspinning_combo_repeat.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\normal.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\npc_subgoals.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\obj_act.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\pursuit.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\route_move.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\set_number_realtime.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\set_timer_realtime.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\specialTurn.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\step.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\step_safety.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\table_ai_common.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\team_call_help.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\team_reply_help.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\top_goal.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\turn.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\turnaround.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\use_item.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\wait_on_failed_path.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\wait_with_anime.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\walk_around.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\walk_around_on_failed_path.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\weapon_change.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    },
+    {
+      "file": "decompiled_verified\\common\\yousumi_action.lua",
+      "group": "common",
+      "syntax_valid": true,
+      "stripped_bytecode_identical": false,
+      "original_strip_exit": 0,
+      "recompile_exit": 0
+    }
+  ],
+  "syntax_passed": 112,
+  "bytecode_identical": 4,
+  "character_scripts_identical": 0,
+  "note": "HavokScript is a different VM and is excluded from the Lua 5.0 compiler checks."
+}

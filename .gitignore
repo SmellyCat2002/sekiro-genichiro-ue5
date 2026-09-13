@@ -1,0 +1,28 @@
+# Unreal-generated output and local editor state
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+/Plugins/**/Intermediate/
+
+# Local IDE files
+/.vs/
+/.vscode/
+/.idea/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.pdb
+
+# Python and OS caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local credentials
+.env
+.env.*
+!.env.example

@@ -1,0 +1,2406 @@
+{
+  "schema": 1,
+  "units": "centimeters",
+  "timing": "source animation seconds, divided by rate at runtime",
+  "original_assets_modified": false,
+  "characters": [
+    {
+      "id": "Wolf",
+      "mesh": "/Game/Sekiro/Wolf/SK_Wolf",
+      "mesh_z": -92,
+      "speed": 380,
+      "sprint_speed": 680,
+      "health": 100,
+      "posture": 100,
+      "recovery": 13,
+      "deflect_sound": "/Game/Sekiro/Audio/S_sword-x-sword1",
+      "hit_sound": "/Game/Sekiro/Audio/S_enemy_damage1",
+      "perilous_sound": "/Game/Sekiro/Audio/S_charge-comboattack",
+      "clash_effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000030300",
+      "lightning_effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000671026",
+      "trail": "/Game/Sekiro/FX/Trails/P_AnimTrail_FXR_000034002",
+      "display_name": "狼",
+      "blade_base": "KusabimaruBladeBase",
+      "blade_tip": "KusabimaruBladeTip",
+      "sword": "/Game/Sekiro/Weapons/Static/SM_WP_A_0300",
+      "guard": "/Game/Sekiro/Animations/A_a050_002000",
+      "locomotion": [
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000000",
+          "right": 0,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000200",
+          "right": 0,
+          "forward": 180
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000201",
+          "right": 0,
+          "forward": -180
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000202",
+          "right": -180,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000203",
+          "right": 180,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000500",
+          "right": 0,
+          "forward": 680
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000501",
+          "right": 0,
+          "forward": -680
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000502",
+          "right": -680,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Animations/A_a000_000503",
+          "right": 680,
+          "forward": 0
+        }
+      ],
+      "moves": [
+        {
+          "id": "Slash1",
+          "source": "/Game/Sekiro/Animations/A_a050_300020",
+          "source_end": 1.9333332777023315,
+          "root_motion": true,
+          "root_scale": 0.4,
+          "damage": 16,
+          "posture": 19,
+          "rate": 1.2,
+          "windows": [
+            {
+              "start": 0.433333,
+              "end": 0.566667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.333333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "cancel_at": 0.72,
+          "buffer_at": 0.47
+        },
+        {
+          "id": "Slash2",
+          "source": "/Game/Sekiro/Animations/A_a050_300030",
+          "source_end": 1.9333332777023315,
+          "root_motion": true,
+          "root_scale": 0.4,
+          "damage": 17,
+          "posture": 20,
+          "rate": 1.2,
+          "windows": [
+            {
+              "start": 0.333333,
+              "end": 0.466667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.23333299999999998,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "cancel_at": 0.65,
+          "buffer_at": 0.4
+        },
+        {
+          "id": "Slash3",
+          "source": "/Game/Sekiro/Animations/A_a050_300040",
+          "source_end": 1.8666666746139526,
+          "root_motion": true,
+          "root_scale": 0.4,
+          "damage": 20,
+          "posture": 23,
+          "rate": 1.2,
+          "windows": [
+            {
+              "start": 0.433333,
+              "end": 0.566667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.333333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "cancel_at": 0.75,
+          "buffer_at": 0.5
+        },
+        {
+          "id": "Thrust",
+          "source": "/Game/Sekiro/Animations/A_a050_301000",
+          "source_end": 2.1666667461395264,
+          "root_motion": true,
+          "root_scale": 0.35,
+          "damage": 27,
+          "posture": 27,
+          "rate": 1.3,
+          "windows": [
+            {
+              "start": 0.766667,
+              "end": 0.833333
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.666667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "attack": "Thrust",
+          "cancel_at": 1.08,
+          "buffer_at": 0.8800000000000001
+        },
+        {
+          "id": "Jump",
+          "source": "/Game/Sekiro/Animations/A_a000_201110",
+          "source_end": 1.1,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Free",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Heal",
+          "source": "/Game/Sekiro/Animations/A_a000_250000",
+          "source_end": 2.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.7,
+              "sound": "/Game/Sekiro/Audio/S_EST-drink"
+            }
+          ],
+          "state": "Healing",
+          "effect_at": 0.7,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Hit",
+          "source": "/Game/Sekiro/Animations/A_a000_100100",
+          "source_end": 0.8333333134651184,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "HitHeavy",
+          "source": "/Game/Sekiro/Animations/A_a000_100200",
+          "source_end": 2.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "GuardBreak",
+          "source": "/Game/Sekiro/Animations/A_a000_100200",
+          "source_end": 2.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "hold_pose": true,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Death",
+          "source": "/Game/Sekiro/Animations/A_a000_100801",
+          "source_end": 1.6666666269302368,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Dead",
+          "hold_pose": true,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Revive",
+          "source": "/Game/Sekiro/Animations/A_a000_100321",
+          "source_end": 1.6666666269302368,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Healing",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Execute",
+          "source": "/Game/Sekiro/Animations/A_a200_510000",
+          "source_end": 2.3,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Paired",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Mikiri",
+          "source": "/Game/Sekiro/Animations/A_a200_511300",
+          "source_end": 0.85,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Paired",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "LightningReturn",
+          "source": "/Game/Sekiro/Animations/A_a050_300110",
+          "source_end": 0.85,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 135,
+          "posture": 95,
+          "rate": 1.5,
+          "windows": [],
+          "projectiles": [
+            0.16
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.04,
+              "effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000671026",
+              "socket": "R_Weapon"
+            }
+          ],
+          "attack": "Lightning",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "DodgeForward",
+          "source": "/Game/Sekiro/Animations/A_a000_213301",
+          "source_end": 1.2,
+          "root_motion": true,
+          "root_scale": 0.45,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1.6,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Dodging",
+          "invulnerable_start": 0,
+          "invulnerable_end": 0.32,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "DodgeBack",
+          "source": "/Game/Sekiro/Animations/A_a000_213302",
+          "source_end": 1.2,
+          "root_motion": true,
+          "root_scale": 0.45,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1.6,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Dodging",
+          "invulnerable_start": 0,
+          "invulnerable_end": 0.32,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "DodgeLeft",
+          "source": "/Game/Sekiro/Animations/A_a000_213303",
+          "source_end": 1.2,
+          "root_motion": true,
+          "root_scale": 0.45,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1.6,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Dodging",
+          "invulnerable_start": 0,
+          "invulnerable_end": 0.32,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "DodgeRight",
+          "source": "/Game/Sekiro/Animations/A_a000_213304",
+          "source_end": 1.2,
+          "root_motion": true,
+          "root_scale": 0.45,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1.6,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Dodging",
+          "invulnerable_start": 0,
+          "invulnerable_end": 0.32,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        }
+      ]
+    },
+    {
+      "id": "Armored",
+      "mesh": "/Game/Sekiro/Genichiro/Characters/c7100/SK_Genichiro_Armored",
+      "mesh_z": -92,
+      "speed": 320,
+      "sprint_speed": 560,
+      "health": 600,
+      "posture": 240,
+      "recovery": 17,
+      "deflect_sound": "/Game/Sekiro/Audio/S_sword-x-sword1",
+      "hit_sound": "/Game/Sekiro/Audio/S_enemy_damage1",
+      "perilous_sound": "/Game/Sekiro/Audio/S_charge-comboattack",
+      "clash_effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000030300",
+      "lightning_effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000671026",
+      "trail": "/Game/Sekiro/FX/Trails/P_AnimTrail_FXR_000034002",
+      "display_name": "苇名弦一郎",
+      "blade_base": "BladeBase",
+      "blade_tip": "BladeTip",
+      "guard": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_500000",
+      "locomotion": [
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_400000",
+          "right": 0,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405000",
+          "right": 0,
+          "forward": 160
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405001",
+          "right": 0,
+          "forward": -160
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405002",
+          "right": -160,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405003",
+          "right": 160,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405010",
+          "right": 0,
+          "forward": 560
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405001",
+          "right": 0,
+          "forward": -560
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405002",
+          "right": -560,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_405003",
+          "right": 560,
+          "forward": 0
+        }
+      ],
+      "moves": [
+        {
+          "id": "Cut1",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003000",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.666667,
+              "end": 0.833333
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.566667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.0733329999999999,
+          "buffer_at": 0.8733329999999999
+        },
+        {
+          "id": "Cut2",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003001",
+          "source_end": 2.366666555404663,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.766667,
+              "end": 0.866667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.666667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.1066669999999998,
+          "buffer_at": 0.9066669999999999
+        },
+        {
+          "id": "Cut3",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003002",
+          "source_end": 1.3333333730697632,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.266667,
+              "end": 0.366667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.16666699999999998,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 0.6066670000000001,
+          "buffer_at": 0.40666700000000006
+        },
+        {
+          "id": "Cut4",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003003",
+          "source_end": 2.4666666984558105,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.8,
+              "end": 1
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.7000000000000001,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.24,
+          "buffer_at": 1.04
+        },
+        {
+          "id": "DoubleCut",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003004",
+          "source_end": 2.5999999046325684,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.8,
+              "end": 0.933333
+            },
+            {
+              "start": 1.2,
+              "end": 1.3
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.7000000000000001,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 1.0999999999999999,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.54,
+          "buffer_at": 1.34
+        },
+        {
+          "id": "JumpCut",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003005",
+          "source_end": 2.4000000953674316,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 32,
+          "posture": 34,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.933333,
+              "end": 1.1
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.833333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.34,
+          "buffer_at": 1.1400000000000001,
+          "interruptible": false
+        },
+        {
+          "id": "ShortFlurry",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003010",
+          "source_end": 2.5,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.533333,
+              "end": 0.666667
+            },
+            {
+              "start": 0.833333,
+              "end": 0.933333
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.43333299999999997,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 0.733333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.173333,
+          "buffer_at": 0.973333
+        },
+        {
+          "id": "Bow",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003014",
+          "source_end": 2.633333444595337,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 18,
+          "posture": 18,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [
+            0.733333
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "turn_until": 0.35,
+          "cancel_at": 0.973333,
+          "buffer_at": 0.773333,
+          "attack": "Arrow"
+        },
+        {
+          "id": "BowFollow",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003015",
+          "source_end": 2.5,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 1.033333,
+              "end": 1.2
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.9333330000000001,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.44,
+          "buffer_at": 1.24
+        },
+        {
+          "id": "RunningCut",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003016",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 32,
+          "posture": 34,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.966667,
+              "end": 1.166667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.8666670000000001,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.406667,
+          "buffer_at": 1.206667,
+          "interruptible": false
+        },
+        {
+          "id": "JumpBow",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003018",
+          "source_end": 3.0333333015441895,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 18,
+          "posture": 18,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [
+            0.866667,
+            1.133333
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "turn_until": 0.35,
+          "cancel_at": 1.373333,
+          "buffer_at": 1.173333,
+          "attack": "Arrow"
+        },
+        {
+          "id": "Thrust",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003025",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 35,
+          "posture": 36,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.733333,
+              "end": 0.9
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.633333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.1400000000000001,
+          "buffer_at": 0.9400000000000002,
+          "attack": "Thrust",
+          "interruptible": false
+        },
+        {
+          "id": "Sweep",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003021",
+          "source_end": 2.9000000953674316,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 32,
+          "posture": 32,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.833333,
+              "end": 2
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.733333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 2.24,
+          "buffer_at": 2.04,
+          "attack": "Sweep",
+          "interruptible": false
+        },
+        {
+          "id": "MedicinePunish",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003023",
+          "source_end": 3.1666667461395264,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 18,
+          "posture": 18,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [
+            1.533333
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "turn_until": 0.35,
+          "cancel_at": 1.773333,
+          "buffer_at": 1.573333,
+          "attack": "Arrow"
+        },
+        {
+          "id": "LowThrust",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003025",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 35,
+          "posture": 36,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.733333,
+              "end": 0.9
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.633333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.1400000000000001,
+          "buffer_at": 0.9400000000000002,
+          "attack": "Thrust",
+          "interruptible": false
+        },
+        {
+          "id": "Counter",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003029",
+          "source_end": 2.4666666984558105,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.266667,
+              "end": 0.4
+            },
+            {
+              "start": 0.6,
+              "end": 0.7
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.16666699999999998,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 0.5,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 0.94,
+          "buffer_at": 0.74
+        },
+        {
+          "id": "LongComboStart",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003040",
+          "source_end": 4.333333492279053,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 17,
+          "posture": 20,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 1.966667,
+              "end": 2.066667
+            },
+            {
+              "start": 2.3,
+              "end": 2.4
+            },
+            {
+              "start": 2.8,
+              "end": 2.966667
+            },
+            {
+              "start": 3.166667,
+              "end": 3.3
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 1.8666669999999999,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 2.1999999999999997,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 2.6999999999999997,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 3.066667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 3.54,
+          "buffer_at": 3.34,
+          "interruptible": false
+        },
+        {
+          "id": "LongComboEnd",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_003041",
+          "source_end": 3.2333333492279053,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 17,
+          "posture": 20,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.166667,
+              "end": 0.266667
+            },
+            {
+              "start": 0.466667,
+              "end": 0.566667
+            },
+            {
+              "start": 1.266667,
+              "end": 1.4
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.066667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 0.36666699999999997,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 1.166667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.64,
+          "buffer_at": 1.44,
+          "interruptible": false
+        },
+        {
+          "id": "Hit",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_008010",
+          "source_end": 1.5,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "HitHeavy",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_008130",
+          "source_end": 4.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "GuardBreak",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_007110",
+          "source_end": 1.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "hold_pose": true,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "MikiriVictim",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_007620",
+          "source_end": 0.85,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Paired",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "ExecutionVictim",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_008900",
+          "source_end": 2.3,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Paired",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Recover",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_007620",
+          "source_end": 2.5,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Transition",
+          "source_start": 1.2,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "PhaseIntro",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_400000",
+          "source_end": 2.4,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Transition",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Death",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7100/A_c7100_a000_007110",
+          "source_end": 1.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Dead",
+          "hold_pose": true,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        }
+      ],
+      "patterns": [
+        {
+          "id": "FourCuts",
+          "moves": [
+            "Cut1",
+            "Cut2",
+            "Cut3",
+            "Cut4"
+          ],
+          "min_distance": 0,
+          "max_distance": 280,
+          "weight": 28,
+          "cooldown": 3,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "CutThrust",
+          "moves": [
+            "Cut1",
+            "Cut2",
+            "ShortFlurry",
+            "LowThrust"
+          ],
+          "min_distance": 0,
+          "max_distance": 280,
+          "weight": 15,
+          "cooldown": 6,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "DoubleCut",
+          "moves": [
+            "DoubleCut"
+          ],
+          "min_distance": 0,
+          "max_distance": 300,
+          "weight": 12,
+          "cooldown": 3,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "LongCombo",
+          "moves": [
+            "LongComboStart",
+            "LongComboEnd"
+          ],
+          "min_distance": 0,
+          "max_distance": 320,
+          "weight": 12,
+          "cooldown": 10,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "BowFollow",
+          "moves": [
+            "Bow",
+            "BowFollow"
+          ],
+          "min_distance": 250,
+          "max_distance": 650,
+          "weight": 18,
+          "cooldown": 4,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "RetreatBow",
+          "moves": [
+            "JumpBow"
+          ],
+          "min_distance": 0,
+          "max_distance": 290,
+          "weight": 8,
+          "cooldown": 7,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "JumpThrust",
+          "moves": [
+            "JumpCut",
+            "Thrust"
+          ],
+          "min_distance": 140,
+          "max_distance": 420,
+          "weight": 16,
+          "cooldown": 7,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "JumpSweep",
+          "moves": [
+            "JumpCut",
+            "Sweep"
+          ],
+          "min_distance": 120,
+          "max_distance": 400,
+          "weight": 18,
+          "cooldown": 7,
+          "min_phase": 1,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "RunningCut",
+          "moves": [
+            "RunningCut"
+          ],
+          "min_distance": 320,
+          "max_distance": 850,
+          "weight": 25,
+          "cooldown": 4,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "Bow",
+          "moves": [
+            "Bow"
+          ],
+          "min_distance": 500,
+          "max_distance": 1100,
+          "weight": 25,
+          "cooldown": 4,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "710000_battle.lua; gameplay distances in cm"
+        }
+      ]
+    },
+    {
+      "id": "Tomoe",
+      "mesh": "/Game/Sekiro/Genichiro/Characters/c7110/SK_Genichiro_Tomoe",
+      "mesh_z": -92,
+      "speed": 320,
+      "sprint_speed": 560,
+      "health": 540,
+      "posture": 220,
+      "recovery": 17,
+      "deflect_sound": "/Game/Sekiro/Audio/S_sword-x-sword1",
+      "hit_sound": "/Game/Sekiro/Audio/S_enemy_damage1",
+      "perilous_sound": "/Game/Sekiro/Audio/S_charge-comboattack",
+      "clash_effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000030300",
+      "lightning_effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000671026",
+      "trail": "/Game/Sekiro/FX/Trails/P_AnimTrail_FXR_000034002",
+      "display_name": "巴之雷 · 弦一郎",
+      "blade_base": "BladeBase",
+      "blade_tip": "BladeTip",
+      "guard": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_400000",
+      "locomotion": [
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_400000",
+          "right": 0,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405000",
+          "right": 0,
+          "forward": 160
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405001",
+          "right": 0,
+          "forward": -160
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405002",
+          "right": -160,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405003",
+          "right": 160,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405010",
+          "right": 0,
+          "forward": 560
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405001",
+          "right": 0,
+          "forward": -560
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405002",
+          "right": -560,
+          "forward": 0
+        },
+        {
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_405003",
+          "right": 560,
+          "forward": 0
+        }
+      ],
+      "moves": [
+        {
+          "id": "Cut1",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003000",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.666667,
+              "end": 0.833333
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.566667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.0733329999999999,
+          "buffer_at": 0.8733329999999999
+        },
+        {
+          "id": "Cut2",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003001",
+          "source_end": 2.366666555404663,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.766667,
+              "end": 0.866667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.666667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.1066669999999998,
+          "buffer_at": 0.9066669999999999
+        },
+        {
+          "id": "Cut3",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003002",
+          "source_end": 1.3333333730697632,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.266667,
+              "end": 0.366667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.16666699999999998,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 0.6066670000000001,
+          "buffer_at": 0.40666700000000006
+        },
+        {
+          "id": "Cut4",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003003",
+          "source_end": 2.4666666984558105,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.8,
+              "end": 1
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.7000000000000001,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.24,
+          "buffer_at": 1.04
+        },
+        {
+          "id": "DoubleCut",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003004",
+          "source_end": 2.5999999046325684,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.266667,
+              "end": 0.366667
+            },
+            {
+              "start": 0.8,
+              "end": 0.933333
+            },
+            {
+              "start": 1.2,
+              "end": 1.3
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.16666699999999998,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 0.7000000000000001,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 1.0999999999999999,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.54,
+          "buffer_at": 1.34
+        },
+        {
+          "id": "JumpCut",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003005",
+          "source_end": 2.4000000953674316,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 32,
+          "posture": 34,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.933333,
+              "end": 1.1
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.833333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.34,
+          "buffer_at": 1.1400000000000001,
+          "interruptible": false
+        },
+        {
+          "id": "ShortFlurry",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003010",
+          "source_end": 2.5,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.533333,
+              "end": 0.666667
+            },
+            {
+              "start": 0.833333,
+              "end": 0.933333
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.43333299999999997,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 0.733333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.173333,
+          "buffer_at": 0.973333
+        },
+        {
+          "id": "Bow",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003014",
+          "source_end": 2.633333444595337,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 18,
+          "posture": 18,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [
+            0.733333
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "turn_until": 0.35,
+          "cancel_at": 0.973333,
+          "buffer_at": 0.773333,
+          "attack": "Arrow"
+        },
+        {
+          "id": "BowFollow",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003015",
+          "source_end": 2.5,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.933333,
+              "end": 1.2
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.833333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.44,
+          "buffer_at": 1.24
+        },
+        {
+          "id": "RunningCut",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003016",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 32,
+          "posture": 34,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.966667,
+              "end": 1.166667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.8666670000000001,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.406667,
+          "buffer_at": 1.206667,
+          "interruptible": false
+        },
+        {
+          "id": "JumpBow",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003018",
+          "source_end": 3.0333333015441895,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 18,
+          "posture": 18,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [
+            0.866667,
+            1.133333
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "turn_until": 0.35,
+          "cancel_at": 1.373333,
+          "buffer_at": 1.173333,
+          "attack": "Arrow"
+        },
+        {
+          "id": "Thrust",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003025",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 35,
+          "posture": 36,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.733333,
+              "end": 0.9
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.633333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.1400000000000001,
+          "buffer_at": 0.9400000000000002,
+          "attack": "Thrust",
+          "interruptible": false
+        },
+        {
+          "id": "Sweep",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003021",
+          "source_end": 4.233333110809326,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 32,
+          "posture": 32,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.833333,
+              "end": 2.466667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.733333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 2.7066670000000004,
+          "buffer_at": 2.506667,
+          "attack": "Sweep",
+          "interruptible": false
+        },
+        {
+          "id": "MedicinePunish",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003023",
+          "source_end": 3.1666667461395264,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 18,
+          "posture": 18,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [
+            1.533333
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "turn_until": 0.35,
+          "cancel_at": 1.773333,
+          "buffer_at": 1.573333,
+          "attack": "Arrow"
+        },
+        {
+          "id": "LowThrust",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003025",
+          "source_end": 2.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 35,
+          "posture": 36,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.733333,
+              "end": 0.9
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.633333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.1400000000000001,
+          "buffer_at": 0.9400000000000002,
+          "attack": "Thrust",
+          "interruptible": false
+        },
+        {
+          "id": "Counter",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003029",
+          "source_end": 2.4666666984558105,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 25,
+          "posture": 26,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.266667,
+              "end": 0.4
+            },
+            {
+              "start": 0.6,
+              "end": 0.7
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.16666699999999998,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 0.5,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 0.94,
+          "buffer_at": 0.74
+        },
+        {
+          "id": "LongComboStart",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003040",
+          "source_end": 4.333333492279053,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 17,
+          "posture": 20,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 1.966667,
+              "end": 2.066667
+            },
+            {
+              "start": 2.266667,
+              "end": 2.4
+            },
+            {
+              "start": 2.8,
+              "end": 2.966667
+            },
+            {
+              "start": 3.133333,
+              "end": 3.266667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 1.8666669999999999,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 2.166667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 2.6999999999999997,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 3.033333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 3.506667,
+          "buffer_at": 3.306667,
+          "interruptible": false
+        },
+        {
+          "id": "LongComboEnd",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003041",
+          "source_end": 3.2333333492279053,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 17,
+          "posture": 20,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 0.166667,
+              "end": 0.266667
+            },
+            {
+              "start": 0.433333,
+              "end": 0.566667
+            },
+            {
+              "start": 1.266667,
+              "end": 1.4
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 0.066667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 0.333333,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 1.166667,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "turn_until": 0.35,
+          "cancel_at": 1.64,
+          "buffer_at": 1.44,
+          "interruptible": false
+        },
+        {
+          "id": "Hit",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_008010",
+          "source_end": 1.5,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "HitHeavy",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_008130",
+          "source_end": 4.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "GuardBreak",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_007110",
+          "source_end": 1.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Staggered",
+          "hold_pose": true,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "MikiriVictim",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_007620",
+          "source_end": 0.85,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Paired",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "ExecutionVictim",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_008900",
+          "source_end": 2.3,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Paired",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Recover",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_007620",
+          "source_end": 2.5,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Transition",
+          "source_start": 1.2,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "PhaseIntro",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_400000",
+          "source_end": 2.4,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Transition",
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "Death",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_007110",
+          "source_end": 1.0,
+          "root_motion": false,
+          "root_scale": 0.48,
+          "damage": 22,
+          "posture": 19,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [],
+          "state": "Dead",
+          "hold_pose": true,
+          "cancel_at": 0.5,
+          "buffer_at": 0.3
+        },
+        {
+          "id": "LeapingThrust",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003008",
+          "source_end": 3.3333332538604736,
+          "root_motion": true,
+          "root_scale": 0.65,
+          "damage": 39,
+          "posture": 38,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 1.1,
+              "end": 1.233333
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 1.0,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            }
+          ],
+          "attack": "Thrust",
+          "interruptible": false,
+          "turn_until": 0.5,
+          "cancel_at": 1.473333,
+          "buffer_at": 1.273333
+        },
+        {
+          "id": "LightningBow",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003039",
+          "source_end": 3.366666555404663,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 48,
+          "posture": 38,
+          "rate": 1,
+          "windows": [],
+          "projectiles": [
+            1.866667
+          ],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 1.266667,
+              "effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000671026",
+              "socket": "R_Weapon"
+            }
+          ],
+          "attack": "Lightning",
+          "interruptible": false,
+          "cancel_at": 2.106667,
+          "buffer_at": 1.906667
+        },
+        {
+          "id": "LightningSlash",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003042",
+          "source_end": 3.7666666507720947,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 48,
+          "posture": 38,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 1.666667,
+              "end": 1.9
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 1.5666669999999998,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 1.0666669999999998,
+              "effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000671026",
+              "socket": "R_Weapon"
+            }
+          ],
+          "attack": "Lightning",
+          "interruptible": false,
+          "cancel_at": 2.1399999999999997,
+          "buffer_at": 1.9399999999999997
+        },
+        {
+          "id": "LightningSweep",
+          "source": "/Game/Sekiro/Genichiro/Animations/c7110/A_c7110_a000_003043",
+          "source_end": 4.099999904632568,
+          "root_motion": true,
+          "root_scale": 0.6,
+          "damage": 48,
+          "posture": 38,
+          "rate": 1,
+          "windows": [
+            {
+              "start": 2,
+              "end": 2.166667
+            }
+          ],
+          "projectiles": [],
+          "timing_source": "Extracted TAE AttackBehavior; deduplicated time ranges",
+          "cues": [
+            {
+              "time": 1.9,
+              "sound": "/Game/Sekiro/Audio/S_swing-katana"
+            },
+            {
+              "time": 1.4,
+              "effect": "/Game/Sekiro/Genichiro/FX/Niagara/NS_FXR_000671026",
+              "socket": "R_Weapon"
+            }
+          ],
+          "attack": "Lightning",
+          "interruptible": false,
+          "cancel_at": 2.4066669999999997,
+          "buffer_at": 2.2066669999999995
+        }
+      ],
+      "patterns": [
+        {
+          "id": "FourCuts",
+          "moves": [
+            "Cut1",
+            "Cut2",
+            "Cut3",
+            "Cut4"
+          ],
+          "min_distance": 0,
+          "max_distance": 280,
+          "weight": 28,
+          "cooldown": 3,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "CutThrust",
+          "moves": [
+            "Cut1",
+            "Cut2",
+            "ShortFlurry",
+            "LowThrust"
+          ],
+          "min_distance": 0,
+          "max_distance": 280,
+          "weight": 15,
+          "cooldown": 6,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "DoubleCut",
+          "moves": [
+            "DoubleCut"
+          ],
+          "min_distance": 0,
+          "max_distance": 300,
+          "weight": 12,
+          "cooldown": 3,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "LongCombo",
+          "moves": [
+            "LongComboStart",
+            "LongComboEnd"
+          ],
+          "min_distance": 0,
+          "max_distance": 320,
+          "weight": 12,
+          "cooldown": 10,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "BowFollow",
+          "moves": [
+            "Bow",
+            "BowFollow"
+          ],
+          "min_distance": 250,
+          "max_distance": 650,
+          "weight": 18,
+          "cooldown": 4,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "RetreatBow",
+          "moves": [
+            "JumpBow"
+          ],
+          "min_distance": 0,
+          "max_distance": 290,
+          "weight": 8,
+          "cooldown": 7,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "JumpThrust",
+          "moves": [
+            "JumpCut",
+            "Thrust"
+          ],
+          "min_distance": 140,
+          "max_distance": 420,
+          "weight": 16,
+          "cooldown": 7,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "JumpSweep",
+          "moves": [
+            "JumpCut",
+            "Sweep"
+          ],
+          "min_distance": 120,
+          "max_distance": 400,
+          "weight": 18,
+          "cooldown": 7,
+          "min_phase": 1,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "RunningCut",
+          "moves": [
+            "RunningCut"
+          ],
+          "min_distance": 320,
+          "max_distance": 850,
+          "weight": 25,
+          "cooldown": 4,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "Bow",
+          "moves": [
+            "Bow"
+          ],
+          "min_distance": 500,
+          "max_distance": 1100,
+          "weight": 25,
+          "cooldown": 4,
+          "min_phase": 0,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "LeapingThrust",
+          "moves": [
+            "LeapingThrust"
+          ],
+          "min_distance": 270,
+          "max_distance": 1000,
+          "weight": 35,
+          "cooldown": 7,
+          "min_phase": 2,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "LightningBow",
+          "moves": [
+            "LightningBow"
+          ],
+          "min_distance": 250,
+          "max_distance": 1100,
+          "weight": 22,
+          "cooldown": 15,
+          "min_phase": 2,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "LightningSlash",
+          "moves": [
+            "LightningSlash"
+          ],
+          "min_distance": 0,
+          "max_distance": 650,
+          "weight": 22,
+          "cooldown": 15,
+          "min_phase": 2,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        },
+        {
+          "id": "LightningSweep",
+          "moves": [
+            "LightningSweep"
+          ],
+          "min_distance": 0,
+          "max_distance": 650,
+          "weight": 22,
+          "cooldown": 15,
+          "min_phase": 2,
+          "max_phase": 2,
+          "decision_source": "711000_battle.lua; gameplay distances in cm"
+        }
+      ]
+    }
+  ]
+}

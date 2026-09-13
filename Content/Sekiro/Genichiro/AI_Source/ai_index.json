@@ -1,0 +1,4214 @@
+{
+  "title": "弦一郎 AI 原始与反编译脚本",
+  "functions": [
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Initialize",
+      "line": 4,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Activate",
+      "line": 8,
+      "action_id_candidates": [
+        3000,
+        3004,
+        3005,
+        3006,
+        3007,
+        3011,
+        3013,
+        3014,
+        3016,
+        3020,
+        3021,
+        3037,
+        3040,
+        3045,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act01",
+      "line": 195,
+      "action_id_candidates": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3010,
+        3025
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act02",
+      "line": 226,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act03",
+      "line": 243,
+      "action_id_candidates": [
+        3005
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act05",
+      "line": 264,
+      "action_id_candidates": [
+        3007
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act06",
+      "line": 281,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act09",
+      "line": 299,
+      "action_id_candidates": [
+        3040,
+        3041
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act10",
+      "line": 318,
+      "action_id_candidates": [
+        3006
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act11",
+      "line": 336,
+      "action_id_candidates": [
+        3020,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act15",
+      "line": 350,
+      "action_id_candidates": [
+        3014,
+        3015
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act16",
+      "line": 370,
+      "action_id_candidates": [
+        3022
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act20",
+      "line": 389,
+      "action_id_candidates": [
+        3062
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act21",
+      "line": 406,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act22",
+      "line": 415,
+      "action_id_candidates": [
+        5202,
+        5203
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act23",
+      "line": 437,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act24",
+      "line": 467,
+      "action_id_candidates": [
+        3044,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act25",
+      "line": 490,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act26",
+      "line": 504,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act27",
+      "line": 511,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act28",
+      "line": 529,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act30",
+      "line": 548,
+      "action_id_candidates": [
+        3009,
+        3044
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act31",
+      "line": 556,
+      "action_id_candidates": [
+        3003,
+        3045
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act34",
+      "line": 575,
+      "action_id_candidates": [
+        3007,
+        3011
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Act48",
+      "line": 594,
+      "action_id_candidates": [
+        3013,
+        3015
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Interrupt",
+      "line": 614,
+      "action_id_candidates": [
+        3017,
+        3023,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Parry",
+      "line": 671,
+      "action_id_candidates": [
+        3100,
+        3101,
+        3102,
+        3103,
+        5201,
+        5211
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Damaged",
+      "line": 751,
+      "action_id_candidates": [
+        3009,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.ShootReaction",
+      "line": 784,
+      "action_id_candidates": [
+        3100
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki_Activate",
+      "line": 791,
+      "action_id_candidates": [
+        3004,
+        3007,
+        3009,
+        3016,
+        3018,
+        3020,
+        3028,
+        3030,
+        3031,
+        3032,
+        3034,
+        3037,
+        3050,
+        3055,
+        3060,
+        3062,
+        3063,
+        3065,
+        3067,
+        3068,
+        3071,
+        3075,
+        3076,
+        5201,
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki01",
+      "line": 989,
+      "action_id_candidates": [
+        3050
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki02",
+      "line": 996,
+      "action_id_candidates": [
+        3044,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki03",
+      "line": 1007,
+      "action_id_candidates": [
+        3009
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki04",
+      "line": 1032,
+      "action_id_candidates": [
+        3055
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki07",
+      "line": 1039,
+      "action_id_candidates": [
+        3060
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki09",
+      "line": 1045,
+      "action_id_candidates": [
+        3015,
+        3018
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki10",
+      "line": 1052,
+      "action_id_candidates": [
+        3065
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki13",
+      "line": 1058,
+      "action_id_candidates": [
+        3075
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki14",
+      "line": 1064,
+      "action_id_candidates": [
+        3076
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki15",
+      "line": 1070,
+      "action_id_candidates": [
+        3019,
+        3029,
+        3031,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki17",
+      "line": 1097,
+      "action_id_candidates": [
+        3071
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki18",
+      "line": 1103,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki19",
+      "line": 1109,
+      "action_id_candidates": [
+        3044
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki20",
+      "line": 1115,
+      "action_id_candidates": [
+        3007,
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki21",
+      "line": 1140,
+      "action_id_candidates": [
+        3010
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki30",
+      "line": 1146,
+      "action_id_candidates": [
+        3063
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki31",
+      "line": 1153,
+      "action_id_candidates": [
+        3068
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki32",
+      "line": 1160,
+      "action_id_candidates": [
+        3015,
+        3018
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki33",
+      "line": 1172,
+      "action_id_candidates": [
+        3018,
+        3019,
+        3029
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki34",
+      "line": 1191,
+      "action_id_candidates": [
+        3020,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki35",
+      "line": 1198,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki38",
+      "line": 1205,
+      "action_id_candidates": [
+        3025,
+        3030,
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki39",
+      "line": 1224,
+      "action_id_candidates": [
+        3015,
+        3034,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki40",
+      "line": 1236,
+      "action_id_candidates": [
+        3028
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki43",
+      "line": 1243,
+      "action_id_candidates": [
+        3062
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki44",
+      "line": 1250,
+      "action_id_candidates": [
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki45",
+      "line": 1257,
+      "action_id_candidates": [
+        3045
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki46",
+      "line": 1264,
+      "action_id_candidates": [
+        3039
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Kengeki47",
+      "line": 1280,
+      "action_id_candidates": [
+        3038
+      ]
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.NoAction",
+      "line": 1286,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.ActAfter_AdjustSpace",
+      "line": 1291,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Update",
+      "line": 1295,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "function": "Goal.Terminate",
+      "line": 1300,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_logic.lua",
+      "function": "Logic.Main",
+      "line": 3,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710000_logic.lua",
+      "function": "Logic.Interrupt",
+      "line": 31,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Initialize",
+      "line": 4,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Activate",
+      "line": 8,
+      "action_id_candidates": [
+        3000,
+        3004,
+        3005,
+        3006,
+        3007,
+        3009,
+        3013,
+        3014,
+        3016,
+        3018,
+        3026,
+        3031,
+        3037,
+        3038,
+        3045,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act01",
+      "line": 242,
+      "action_id_candidates": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3010,
+        3025
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act02",
+      "line": 273,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act03",
+      "line": 290,
+      "action_id_candidates": [
+        3005
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act04",
+      "line": 311,
+      "action_id_candidates": [
+        3007,
+        3009,
+        3011
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act05",
+      "line": 320,
+      "action_id_candidates": [
+        3007
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act06",
+      "line": 337,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act07",
+      "line": 355,
+      "action_id_candidates": [
+        3014,
+        3038
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act08",
+      "line": 374,
+      "action_id_candidates": [
+        3007,
+        3011,
+        3038
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act09",
+      "line": 394,
+      "action_id_candidates": [
+        3040,
+        3041
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act10",
+      "line": 413,
+      "action_id_candidates": [
+        3006
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act11",
+      "line": 430,
+      "action_id_candidates": [
+        3020,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act12",
+      "line": 444,
+      "action_id_candidates": [
+        3034,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act13",
+      "line": 456,
+      "action_id_candidates": [
+        3018,
+        3031
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act14",
+      "line": 464,
+      "action_id_candidates": [
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act15",
+      "line": 484,
+      "action_id_candidates": [
+        3014,
+        3015
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act16",
+      "line": 504,
+      "action_id_candidates": [
+        3022
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act17",
+      "line": 523,
+      "action_id_candidates": [
+        3014,
+        3018
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act18",
+      "line": 543,
+      "action_id_candidates": [
+        3006,
+        3014,
+        3018
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act20",
+      "line": 564,
+      "action_id_candidates": [
+        3062
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act21",
+      "line": 581,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act22",
+      "line": 590,
+      "action_id_candidates": [
+        5202,
+        5203
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act23",
+      "line": 612,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act24",
+      "line": 642,
+      "action_id_candidates": [
+        3044,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act25",
+      "line": 665,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act26",
+      "line": 679,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act27",
+      "line": 686,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act28",
+      "line": 704,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act30",
+      "line": 723,
+      "action_id_candidates": [
+        3009,
+        3038
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act31",
+      "line": 731,
+      "action_id_candidates": [
+        3003,
+        3045
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act34",
+      "line": 750,
+      "action_id_candidates": [
+        3007,
+        3011
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act35",
+      "line": 769,
+      "action_id_candidates": [
+        3040,
+        3041
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act36",
+      "line": 781,
+      "action_id_candidates": [
+        3040,
+        3049
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act37",
+      "line": 800,
+      "action_id_candidates": [
+        3006,
+        3010,
+        3045
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act38",
+      "line": 820,
+      "action_id_candidates": [
+        3026,
+        3040,
+        3048
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act39",
+      "line": 844,
+      "action_id_candidates": [
+        3006,
+        3026,
+        3048
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act40",
+      "line": 859,
+      "action_id_candidates": [
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act48",
+      "line": 868,
+      "action_id_candidates": [
+        3013,
+        3015
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Act49",
+      "line": 888,
+      "action_id_candidates": [
+        3018,
+        3026,
+        3038
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Interrupt",
+      "line": 902,
+      "action_id_candidates": [
+        3023,
+        3026,
+        3049,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Parry",
+      "line": 967,
+      "action_id_candidates": [
+        3100,
+        3101,
+        3102,
+        3103,
+        5201,
+        5211
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Damaged",
+      "line": 1047,
+      "action_id_candidates": [
+        3009,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.ShootReaction",
+      "line": 1080,
+      "action_id_candidates": [
+        3100
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki_Activate",
+      "line": 1087,
+      "action_id_candidates": [
+        3004,
+        3007,
+        3009,
+        3016,
+        3018,
+        3030,
+        3031,
+        3032,
+        3034,
+        3037,
+        3040,
+        3050,
+        3055,
+        3060,
+        3062,
+        3063,
+        3065,
+        3067,
+        3068,
+        3070,
+        3071,
+        3076,
+        5201,
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki01",
+      "line": 1451,
+      "action_id_candidates": [
+        3050
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki02",
+      "line": 1458,
+      "action_id_candidates": [
+        3044,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki03",
+      "line": 1469,
+      "action_id_candidates": [
+        3009
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki04",
+      "line": 1494,
+      "action_id_candidates": [
+        3055
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki05",
+      "line": 1501,
+      "action_id_candidates": [
+        3061
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki07",
+      "line": 1507,
+      "action_id_candidates": [
+        3060
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki09",
+      "line": 1513,
+      "action_id_candidates": [
+        3015,
+        3018
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki10",
+      "line": 1520,
+      "action_id_candidates": [
+        3065
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki11",
+      "line": 1526,
+      "action_id_candidates": [
+        3004,
+        3070
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki12",
+      "line": 1533,
+      "action_id_candidates": [
+        3018,
+        3026,
+        3038
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki13",
+      "line": 1546,
+      "action_id_candidates": [
+        3075
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki14",
+      "line": 1552,
+      "action_id_candidates": [
+        3076
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki15",
+      "line": 1558,
+      "action_id_candidates": [
+        3019,
+        3029,
+        3031,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki16",
+      "line": 1585,
+      "action_id_candidates": [
+        3044,
+        3070
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki17",
+      "line": 1592,
+      "action_id_candidates": [
+        3071
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki18",
+      "line": 1598,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki19",
+      "line": 1604,
+      "action_id_candidates": [
+        3044
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki20",
+      "line": 1610,
+      "action_id_candidates": [
+        3007,
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki21",
+      "line": 1635,
+      "action_id_candidates": [
+        3010
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki22",
+      "line": 1641,
+      "action_id_candidates": [
+        3065
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki30",
+      "line": 1647,
+      "action_id_candidates": [
+        3063
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki31",
+      "line": 1654,
+      "action_id_candidates": [
+        3068
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki32",
+      "line": 1661,
+      "action_id_candidates": [
+        3015,
+        3018
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki33",
+      "line": 1673,
+      "action_id_candidates": [
+        3018,
+        3019,
+        3029
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki34",
+      "line": 1692,
+      "action_id_candidates": [
+        3020,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki35",
+      "line": 1699,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki37",
+      "line": 1706,
+      "action_id_candidates": [
+        3030,
+        3031
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki38",
+      "line": 1725,
+      "action_id_candidates": [
+        3020,
+        3030
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki39",
+      "line": 1745,
+      "action_id_candidates": [
+        3015,
+        3034,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki40",
+      "line": 1757,
+      "action_id_candidates": [
+        3040,
+        3048,
+        3049
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki41",
+      "line": 1769,
+      "action_id_candidates": [
+        3025,
+        3030
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki42",
+      "line": 1788,
+      "action_id_candidates": [
+        3030,
+        3032
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki43",
+      "line": 1807,
+      "action_id_candidates": [
+        3062
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki44",
+      "line": 1814,
+      "action_id_candidates": [
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki45",
+      "line": 1821,
+      "action_id_candidates": [
+        3045
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki46",
+      "line": 1828,
+      "action_id_candidates": [
+        3039
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki47",
+      "line": 1844,
+      "action_id_candidates": [
+        3038
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki48",
+      "line": 1850,
+      "action_id_candidates": [
+        3040,
+        3048,
+        3049
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Kengeki49",
+      "line": 1863,
+      "action_id_candidates": [
+        3040,
+        3049
+      ]
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.NoAction",
+      "line": 1871,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.ActAfter_AdjustSpace",
+      "line": 1876,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Update",
+      "line": 1880,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "function": "Goal.Terminate",
+      "line": 1885,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_logic.lua",
+      "function": "Logic.Main",
+      "line": 3,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/710300_logic.lua",
+      "function": "Logic.Interrupt",
+      "line": 31,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Initialize",
+      "line": 4,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Activate",
+      "line": 8,
+      "action_id_candidates": [
+        3000,
+        3003,
+        3004,
+        3005,
+        3006,
+        3007,
+        3008,
+        3013,
+        3014,
+        3016,
+        3020,
+        3021,
+        3037,
+        3039,
+        3042,
+        3043,
+        3085,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act01",
+      "line": 223,
+      "action_id_candidates": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3010,
+        3025
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act02",
+      "line": 254,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act03",
+      "line": 271,
+      "action_id_candidates": [
+        3005
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act05",
+      "line": 292,
+      "action_id_candidates": [
+        3007
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act06",
+      "line": 309,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act07",
+      "line": 327,
+      "action_id_candidates": [
+        3020
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act08",
+      "line": 344,
+      "action_id_candidates": [
+        3021
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act09",
+      "line": 361,
+      "action_id_candidates": [
+        3040,
+        3041,
+        3067,
+        3086
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act10",
+      "line": 385,
+      "action_id_candidates": [
+        3006
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act11",
+      "line": 403,
+      "action_id_candidates": [
+        3021
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act12",
+      "line": 416,
+      "action_id_candidates": [
+        3021,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act13",
+      "line": 430,
+      "action_id_candidates": [
+        3012,
+        3039
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act15",
+      "line": 439,
+      "action_id_candidates": [
+        3014,
+        3015,
+        3087
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act16",
+      "line": 462,
+      "action_id_candidates": [
+        3022
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act17",
+      "line": 481,
+      "action_id_candidates": [
+        3039
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act18",
+      "line": 489,
+      "action_id_candidates": [
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act19",
+      "line": 506,
+      "action_id_candidates": [
+        3042
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act20",
+      "line": 524,
+      "action_id_candidates": [
+        3008
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act31",
+      "line": 541,
+      "action_id_candidates": [
+        3003,
+        3045
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act21",
+      "line": 560,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act22",
+      "line": 569,
+      "action_id_candidates": [
+        5202,
+        5203
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act23",
+      "line": 591,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act24",
+      "line": 624,
+      "action_id_candidates": [
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act25",
+      "line": 643,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act26",
+      "line": 657,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act27",
+      "line": 664,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act28",
+      "line": 682,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act34",
+      "line": 701,
+      "action_id_candidates": [
+        3007,
+        3011
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act30",
+      "line": 720,
+      "action_id_candidates": [
+        3008,
+        3009
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act40",
+      "line": 738,
+      "action_id_candidates": [
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act41",
+      "line": 755,
+      "action_id_candidates": [
+        3003,
+        3045,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act42",
+      "line": 775,
+      "action_id_candidates": [
+        3014,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act43",
+      "line": 794,
+      "action_id_candidates": [
+        3036,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act44",
+      "line": 813,
+      "action_id_candidates": [
+        3008,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act45",
+      "line": 832,
+      "action_id_candidates": [
+        3008,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Act48",
+      "line": 851,
+      "action_id_candidates": [
+        3013,
+        3015,
+        3087
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Interrupt",
+      "line": 874,
+      "action_id_candidates": [
+        3008,
+        3009,
+        3016,
+        3018,
+        3080,
+        3085,
+        3086,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Parry",
+      "line": 963,
+      "action_id_candidates": [
+        3100,
+        3101,
+        3103,
+        5201,
+        5211
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Damaged",
+      "line": 1038,
+      "action_id_candidates": [
+        3009,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.ShootReaction",
+      "line": 1071,
+      "action_id_candidates": [
+        3100
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki_Activate",
+      "line": 1078,
+      "action_id_candidates": [
+        3004,
+        3007,
+        3016,
+        3018,
+        3020,
+        3028,
+        3030,
+        3031,
+        3032,
+        3034,
+        3037,
+        3039,
+        3050,
+        3055,
+        3060,
+        3062,
+        3063,
+        3065,
+        3067,
+        3068,
+        3071,
+        3075,
+        3076,
+        3087,
+        5201,
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki01",
+      "line": 1309,
+      "action_id_candidates": [
+        3050
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki02",
+      "line": 1315,
+      "action_id_candidates": [
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki04",
+      "line": 1322,
+      "action_id_candidates": [
+        3055
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki07",
+      "line": 1328,
+      "action_id_candidates": [
+        3060
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki09",
+      "line": 1334,
+      "action_id_candidates": [
+        3018,
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki10",
+      "line": 1341,
+      "action_id_candidates": [
+        3065
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki13",
+      "line": 1347,
+      "action_id_candidates": [
+        3075
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki14",
+      "line": 1353,
+      "action_id_candidates": [
+        3076
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki15",
+      "line": 1359,
+      "action_id_candidates": [
+        3019,
+        3029,
+        3031,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki17",
+      "line": 1386,
+      "action_id_candidates": [
+        3076
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki18",
+      "line": 1392,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki20",
+      "line": 1398,
+      "action_id_candidates": [
+        3007,
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki21",
+      "line": 1423,
+      "action_id_candidates": [
+        3010
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki22",
+      "line": 1429,
+      "action_id_candidates": [
+        3018,
+        3087
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki30",
+      "line": 1436,
+      "action_id_candidates": [
+        3063
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki31",
+      "line": 1443,
+      "action_id_candidates": [
+        3068
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki32",
+      "line": 1450,
+      "action_id_candidates": [
+        3018,
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki33",
+      "line": 1462,
+      "action_id_candidates": [
+        3018,
+        3019,
+        3029
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki34",
+      "line": 1481,
+      "action_id_candidates": [
+        3020,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki35",
+      "line": 1488,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki38",
+      "line": 1495,
+      "action_id_candidates": [
+        3025,
+        3030,
+        3032,
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki39",
+      "line": 1512,
+      "action_id_candidates": [
+        3015,
+        3034,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki40",
+      "line": 1524,
+      "action_id_candidates": [
+        3028
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki41",
+      "line": 1531,
+      "action_id_candidates": [
+        3020
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki43",
+      "line": 1537,
+      "action_id_candidates": [
+        3062
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki44",
+      "line": 1544,
+      "action_id_candidates": [
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki45",
+      "line": 1551,
+      "action_id_candidates": [
+        3042
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki46",
+      "line": 1558,
+      "action_id_candidates": [
+        3039
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Kengeki47",
+      "line": 1573,
+      "action_id_candidates": [
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.NoAction",
+      "line": 1579,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.ActAfter_AdjustSpace",
+      "line": 1584,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Update",
+      "line": 1588,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "function": "Goal.Terminate",
+      "line": 1593,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_logic.lua",
+      "function": "Logic.Main",
+      "line": 3,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711000_logic.lua",
+      "function": "Logic.Interrupt",
+      "line": 31,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Initialize",
+      "line": 4,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Activate",
+      "line": 8,
+      "action_id_candidates": [
+        3000,
+        3003,
+        3004,
+        3005,
+        3006,
+        3007,
+        3008,
+        3013,
+        3014,
+        3016,
+        3018,
+        3020,
+        3021,
+        3027,
+        3037,
+        3039,
+        3042,
+        3043,
+        3085,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act01",
+      "line": 257,
+      "action_id_candidates": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3010,
+        3025
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act02",
+      "line": 300,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act03",
+      "line": 317,
+      "action_id_candidates": [
+        3005
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act04",
+      "line": 338,
+      "action_id_candidates": [
+        3000,
+        3001,
+        3002,
+        3010,
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act05",
+      "line": 381,
+      "action_id_candidates": [
+        3007
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act06",
+      "line": 405,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act07",
+      "line": 429,
+      "action_id_candidates": [
+        3020
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act08",
+      "line": 453,
+      "action_id_candidates": [
+        3021
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act09",
+      "line": 477,
+      "action_id_candidates": [
+        3040,
+        3041,
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act10",
+      "line": 503,
+      "action_id_candidates": [
+        3006
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act11",
+      "line": 528,
+      "action_id_candidates": [
+        3021
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act12",
+      "line": 548,
+      "action_id_candidates": [
+        3021,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act13",
+      "line": 569,
+      "action_id_candidates": [
+        3012,
+        3039
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act14",
+      "line": 585,
+      "action_id_candidates": [
+        3004,
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act15",
+      "line": 610,
+      "action_id_candidates": [
+        3014,
+        3015,
+        3087
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act16",
+      "line": 640,
+      "action_id_candidates": [
+        3022
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act17",
+      "line": 666,
+      "action_id_candidates": [
+        3039
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act18",
+      "line": 674,
+      "action_id_candidates": [
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act19",
+      "line": 691,
+      "action_id_candidates": [
+        3042
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act20",
+      "line": 709,
+      "action_id_candidates": [
+        3008
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act21",
+      "line": 735,
+      "action_id_candidates": [
+        3005,
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act22",
+      "line": 764,
+      "action_id_candidates": [
+        5202,
+        5203
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act23",
+      "line": 793,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act24",
+      "line": 826,
+      "action_id_candidates": [
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act25",
+      "line": 852,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act26",
+      "line": 873,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act27",
+      "line": 887,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act28",
+      "line": 912,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act29",
+      "line": 938,
+      "action_id_candidates": [
+        3016,
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act30",
+      "line": 964,
+      "action_id_candidates": [
+        3008,
+        3009
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act31",
+      "line": 988,
+      "action_id_candidates": [
+        3003,
+        3026,
+        3045
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act32",
+      "line": 1014,
+      "action_id_candidates": [
+        3006,
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act33",
+      "line": 1031,
+      "action_id_candidates": [
+        3014,
+        3015,
+        3026,
+        3087
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act34",
+      "line": 1062,
+      "action_id_candidates": [
+        3007,
+        3011
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act35",
+      "line": 1088,
+      "action_id_candidates": [
+        3026,
+        3040,
+        3044
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act36",
+      "line": 1122,
+      "action_id_candidates": [
+        3040,
+        3049
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act37",
+      "line": 1140,
+      "action_id_candidates": [
+        3040,
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act40",
+      "line": 1159,
+      "action_id_candidates": [
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act41",
+      "line": 1183,
+      "action_id_candidates": [
+        3003,
+        3045,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act42",
+      "line": 1210,
+      "action_id_candidates": [
+        3014,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act43",
+      "line": 1236,
+      "action_id_candidates": [
+        3036,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act44",
+      "line": 1262,
+      "action_id_candidates": [
+        3008,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act45",
+      "line": 1288,
+      "action_id_candidates": [
+        3008,
+        3085
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act46",
+      "line": 1314,
+      "action_id_candidates": [
+        3018,
+        3026,
+        3035
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act48",
+      "line": 1334,
+      "action_id_candidates": [
+        3013,
+        3015,
+        3087
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Act49",
+      "line": 1364,
+      "action_id_candidates": [
+        3026
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Interrupt",
+      "line": 1388,
+      "action_id_candidates": [
+        3008,
+        3009,
+        3016,
+        3024,
+        3027,
+        3038,
+        3080,
+        3092
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Parry",
+      "line": 1486,
+      "action_id_candidates": [
+        3027,
+        3100,
+        3101,
+        3103,
+        5201,
+        5211
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Damaged",
+      "line": 1565,
+      "action_id_candidates": [
+        3009,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.ShootReaction",
+      "line": 1598,
+      "action_id_candidates": [
+        3100
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki_Activate",
+      "line": 1605,
+      "action_id_candidates": [
+        3004,
+        3007,
+        3016,
+        3018,
+        3020,
+        3028,
+        3030,
+        3031,
+        3032,
+        3034,
+        3037,
+        3039,
+        3050,
+        3055,
+        3060,
+        3062,
+        3063,
+        3065,
+        3067,
+        3068,
+        3071,
+        3075,
+        3076,
+        3087,
+        5201,
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki01",
+      "line": 1857,
+      "action_id_candidates": [
+        3050
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki02",
+      "line": 1863,
+      "action_id_candidates": [
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki04",
+      "line": 1870,
+      "action_id_candidates": [
+        3055
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki07",
+      "line": 1876,
+      "action_id_candidates": [
+        3060
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki09",
+      "line": 1882,
+      "action_id_candidates": [
+        3018,
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki10",
+      "line": 1889,
+      "action_id_candidates": [
+        3065
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki12",
+      "line": 1895,
+      "action_id_candidates": [
+        3018,
+        3026,
+        3035
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki13",
+      "line": 1908,
+      "action_id_candidates": [
+        3075
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki14",
+      "line": 1914,
+      "action_id_candidates": [
+        3076
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki15",
+      "line": 1920,
+      "action_id_candidates": [
+        3019,
+        3029,
+        3031,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki17",
+      "line": 1947,
+      "action_id_candidates": [
+        3076
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki18",
+      "line": 1953,
+      "action_id_candidates": [
+        3004
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki20",
+      "line": 1959,
+      "action_id_candidates": [
+        5202
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki21",
+      "line": 1983,
+      "action_id_candidates": [
+        3010
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki22",
+      "line": 1989,
+      "action_id_candidates": [
+        3018,
+        3087
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki30",
+      "line": 1996,
+      "action_id_candidates": [
+        3063
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki31",
+      "line": 2003,
+      "action_id_candidates": [
+        3068
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki32",
+      "line": 2010,
+      "action_id_candidates": [
+        3018,
+        3043
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki33",
+      "line": 2022,
+      "action_id_candidates": [
+        3018,
+        3019,
+        3029
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki34",
+      "line": 2041,
+      "action_id_candidates": [
+        3020,
+        3037
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki35",
+      "line": 2048,
+      "action_id_candidates": [
+        3016
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki38",
+      "line": 2055,
+      "action_id_candidates": [
+        3025,
+        3030,
+        3032,
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki39",
+      "line": 2072,
+      "action_id_candidates": [
+        3015,
+        3034,
+        3036
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki40",
+      "line": 2084,
+      "action_id_candidates": [
+        3028
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki41",
+      "line": 2091,
+      "action_id_candidates": [
+        3020
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki43",
+      "line": 2097,
+      "action_id_candidates": [
+        3062
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki44",
+      "line": 2104,
+      "action_id_candidates": [
+        3067
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki45",
+      "line": 2111,
+      "action_id_candidates": [
+        3042,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki46",
+      "line": 2123,
+      "action_id_candidates": [
+        3039,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Kengeki47",
+      "line": 2144,
+      "action_id_candidates": [
+        3043,
+        5201
+      ]
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.NoAction",
+      "line": 2155,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.ActAfter_AdjustSpace",
+      "line": 2160,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Update",
+      "line": 2164,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "function": "Goal.Terminate",
+      "line": 2169,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_logic.lua",
+      "function": "Logic.Main",
+      "line": 3,
+      "action_id_candidates": []
+    },
+    {
+      "file": "Lua/Characters/711300_logic.lua",
+      "function": "Logic.Interrupt",
+      "line": 31,
+      "action_id_candidates": []
+    }
+  ],
+  "function_action_id_note": "Numeric literals are search candidates, not a fully resolved Havok action-to-animation mapping.",
+  "readable_scripts": 115,
+  "character_lua_scripts": 8,
+  "common_lua_scripts": 104,
+  "hks_scripts": 3,
+  "decision_comparison_cases": 128,
+  "decision_comparison_matching": 128,
+  "native_ue_behavior_tree_created": false,
+  "files": [
+    {
+      "file": "Lua/Characters/710000_battle.lua",
+      "bytes": 56117,
+      "sha256": "3acba43094a796786d0db9cbdec4b5a1c93432d00422e8d7e64996c707fccadd"
+    },
+    {
+      "file": "OriginalBytecode/characters/710000_battle.lua",
+      "bytes": 40542,
+      "sha256": "755c22f9001b859d69fc1a73503b9533513e5f3a86c0c98f79a669eb56528aa1"
+    },
+    {
+      "file": "Lua/Characters/710000_logic.lua",
+      "bytes": 2246,
+      "sha256": "7e298a8cd975d67700bd6b1db2a3d7f2afdd6ec18f256407de648ff6f4798f78"
+    },
+    {
+      "file": "OriginalBytecode/characters/710000_logic.lua",
+      "bytes": 1774,
+      "sha256": "6677ea5df0ba7f31ee181dc7945073b89c0ec35df943c905d3e62d849f7347e5"
+    },
+    {
+      "file": "Lua/Characters/710300_battle.lua",
+      "bytes": 80936,
+      "sha256": "b283219d70160159b9c260b0a08f0efa81ec9fd0d769c9aac32edfca311e0332"
+    },
+    {
+      "file": "OriginalBytecode/characters/710300_battle.lua",
+      "bytes": 56804,
+      "sha256": "2d774522c4066800a81f815e9a7613dbc86cdd60316fc1723da645883edc1aaa"
+    },
+    {
+      "file": "Lua/Characters/710300_logic.lua",
+      "bytes": 2246,
+      "sha256": "088c7706e61b7c1adbe2626b33721f63059561214d76b0a5cdec3f0759ea17e6"
+    },
+    {
+      "file": "OriginalBytecode/characters/710300_logic.lua",
+      "bytes": 1774,
+      "sha256": "f6d9135c2ebfa8f9e70821df278fdbb455b39e8675a4c999f665b330fde44cd9"
+    },
+    {
+      "file": "Lua/Characters/711000_battle.lua",
+      "bytes": 69022,
+      "sha256": "4c34ccac13935b026d0cadfe1977cbb575b63c03f3b4dd8163c1b8e4d42864d9"
+    },
+    {
+      "file": "OriginalBytecode/characters/711000_battle.lua",
+      "bytes": 48959,
+      "sha256": "74825acf850c423220b968673d5f4aca1c10485ebc41ef5c3ca42b58e1a0893e"
+    },
+    {
+      "file": "Lua/Characters/711000_logic.lua",
+      "bytes": 2246,
+      "sha256": "37737b0d92bcf95288a80e0a5c50ee4f83b1a963525490886869a9aa8a998456"
+    },
+    {
+      "file": "OriginalBytecode/characters/711000_logic.lua",
+      "bytes": 1774,
+      "sha256": "98ec704dcaa4555f7a2f55893833a80e367202cb4a1c76ccaeca61a31c5d6ece"
+    },
+    {
+      "file": "Lua/Characters/711300_battle.lua",
+      "bytes": 97389,
+      "sha256": "5af19822e944225462bdf0e683d3a5e6a0c15b1ed8141a924dbfe3201d405535"
+    },
+    {
+      "file": "OriginalBytecode/characters/711300_battle.lua",
+      "bytes": 67355,
+      "sha256": "db2c62b4618d3622a06a5189c415e1a68d5c29bfce38d3004c83e511fa58c36c"
+    },
+    {
+      "file": "Lua/Characters/711300_logic.lua",
+      "bytes": 2246,
+      "sha256": "4c1a82aaa651af5b990180030a8ac248aab557f92fa160d4837f1aa69cd387db"
+    },
+    {
+      "file": "OriginalBytecode/characters/711300_logic.lua",
+      "bytes": 1774,
+      "sha256": "2d93cabbfb865ea15388252d2e4764c4cdecafe25bb470e261e13cfc108bb9a7"
+    },
+    {
+      "file": "Lua/Common/000100_platoon.lua",
+      "bytes": 559,
+      "sha256": "edc20c59ba0a106f5c2ca13a7aee826ba24e5c24c6b2633e471d7df1ba93c5a7"
+    },
+    {
+      "file": "OriginalBytecode/common/000100_platoon.lua",
+      "bytes": 755,
+      "sha256": "d6ebd6529b03fdead9c9bbc2c72ebbee2b77355dc46011a8574f7252bc50f086"
+    },
+    {
+      "file": "Lua/Common/000110_platoon.lua",
+      "bytes": 557,
+      "sha256": "818702d1c049e27c6890c49ae4fdcf2c337ebbf7f79bac338026c61c1ae0ed99"
+    },
+    {
+      "file": "OriginalBytecode/common/000110_platoon.lua",
+      "bytes": 746,
+      "sha256": "6579fc81b923342c6b563b44c53bf187d85a028ab5e8bf5e641fa3a33a0d4e79"
+    },
+    {
+      "file": "Lua/Common/000120_platoon.lua",
+      "bytes": 679,
+      "sha256": "db25e082b3abe5525238effaad3e706d716ef9e35ce74ca2e75f80150aa6987d"
+    },
+    {
+      "file": "OriginalBytecode/common/000120_platoon.lua",
+      "bytes": 806,
+      "sha256": "60614ba3572fbd5985e235f96c64a8be7e15afbfd3a6d58393fb5dcee39e49e9"
+    },
+    {
+      "file": "Lua/Common/000130_platoon.lua",
+      "bytes": 559,
+      "sha256": "1d84d7e8eacbc47c4604110efb9876c9758496750adb7f5c3670c926067d017b"
+    },
+    {
+      "file": "OriginalBytecode/common/000130_platoon.lua",
+      "bytes": 719,
+      "sha256": "a8ac123cc45eb6dbf1c7ede20527136705e09187b3d624d31381d03d55c0fddb"
+    },
+    {
+      "file": "Lua/Common/000140_platoon.lua",
+      "bytes": 616,
+      "sha256": "188ea999c0c4489859588e3d4faa03860e26365c5186ea22388e4c88e2c9c76d"
+    },
+    {
+      "file": "OriginalBytecode/common/000140_platoon.lua",
+      "bytes": 775,
+      "sha256": "cbe328ac09ff46d946b26b1e09d18204631d91c7a6adea9e5b86237e7eb7694d"
+    },
+    {
+      "file": "Lua/Common/000150_platoon.lua",
+      "bytes": 854,
+      "sha256": "b683a9d6079e4f0f5ef084bbeaa90bb57cedca7bce7148b8be5d2fa2d454fa83"
+    },
+    {
+      "file": "OriginalBytecode/common/000150_platoon.lua",
+      "bytes": 1005,
+      "sha256": "d4869542fe67d8c2dd137eb8e696d351c67f52e3763e69eeec306762a8cdced9"
+    },
+    {
+      "file": "Lua/Common/000160_platoon.lua",
+      "bytes": 559,
+      "sha256": "a01c9da37775cea3152998867b31f90e972f16c36e5d145afdcab0c29bebddc9"
+    },
+    {
+      "file": "OriginalBytecode/common/000160_platoon.lua",
+      "bytes": 746,
+      "sha256": "762bc94b7e1eb397d0b8a39a066102a35ba090042499c83881a1775615092d5e"
+    },
+    {
+      "file": "Lua/Common/001540_logic.lua",
+      "bytes": 261,
+      "sha256": "4c8ab39575bde3851fae043a569f73e1ea37f53be813999c2f689ad76e7c1760"
+    },
+    {
+      "file": "OriginalBytecode/common/001540_logic.lua",
+      "bytes": 440,
+      "sha256": "1f32ca35564b71f230f2d064459537ce62ab1a8b4b33567eeeb245e2cfe74a9c"
+    },
+    {
+      "file": "Lua/Common/010000_logic.lua",
+      "bytes": 263,
+      "sha256": "e7d3855a2252fd99fd44c7b1c8e2fcca16b6951b1f06b9624f38651663d98f0f"
+    },
+    {
+      "file": "OriginalBytecode/common/010000_logic.lua",
+      "bytes": 378,
+      "sha256": "43edfc0d39e99e50e77594c248306cbaf606a2ad2346599731d6987966faeff8"
+    },
+    {
+      "file": "Lua/Common/011000_battle.lua",
+      "bytes": 647,
+      "sha256": "f7d2887b6aa5c6e1d8312825dc7f794a9489f80c8152915aa14d9a99dd703d7e"
+    },
+    {
+      "file": "OriginalBytecode/common/011000_battle.lua",
+      "bytes": 775,
+      "sha256": "2d7a3a3959233474be565649459c6fd553f4984aa4ca9c09712534ef5d17ed2b"
+    },
+    {
+      "file": "Lua/Common/011000_logic.lua",
+      "bytes": 209,
+      "sha256": "a5ec69ef9597a02525efaddc975468c8c0c5f3f5f5ccd31c21e470bf5d6ab9db"
+    },
+    {
+      "file": "OriginalBytecode/common/011000_logic.lua",
+      "bytes": 370,
+      "sha256": "8971868a86ce4db7625cc9fc645a2dd46d23a75eaf17d9c470c772447defd005"
+    },
+    {
+      "file": "Lua/Common/011001_logic.lua",
+      "bytes": 834,
+      "sha256": "68766437f24ed7f759bfd653ad28084e8af1e2f421abf387dff1ef2043b6a647"
+    },
+    {
+      "file": "OriginalBytecode/common/011001_logic.lua",
+      "bytes": 1039,
+      "sha256": "ef36977fb1c3487f82d26ed97be1f5753f2f8f88f9a77cdc8e66e0408a42e42a"
+    },
+    {
+      "file": "Lua/Common/014000_battle.lua",
+      "bytes": 708,
+      "sha256": "6f8f5689b5bf55daa3f2ebf14d3a73798ead0420089ea5a5087ae2a2095b0a74"
+    },
+    {
+      "file": "OriginalBytecode/common/014000_battle.lua",
+      "bytes": 957,
+      "sha256": "fce140849da566efa457b3a5d9776f08c13e41d2abf7d14737cc0c47be046f7d"
+    },
+    {
+      "file": "Lua/Common/after_attack_act.lua",
+      "bytes": 5981,
+      "sha256": "1352f386b5f20d8af91ccaa5af35ce6c10661a093f0579a232aaf699730a64a0"
+    },
+    {
+      "file": "OriginalBytecode/common/after_attack_act.lua",
+      "bytes": 3475,
+      "sha256": "9cc043094548da9946c41bc98ab5c371c7ed21e5b9b29192d48943321acb81d4"
+    },
+    {
+      "file": "Lua/Common/ai_define.lua",
+      "bytes": 18019,
+      "sha256": "76bf1045757252e8e628149a82333473ef36fccb6401feadd437ac7c9f0bf33b"
+    },
+    {
+      "file": "OriginalBytecode/common/ai_define.lua",
+      "bytes": 26084,
+      "sha256": "5334a3f98759b53534f3335f69b5bbe55bc0f943e7362c1a1bb3fdbfe225a20c"
+    },
+    {
+      "file": "Lua/Common/approach_lifeSuccess.lua",
+      "bytes": 802,
+      "sha256": "7bcb498347de08765403b8618882e8803741d256d9859f3dd0d6381402829a7c"
+    },
+    {
+      "file": "OriginalBytecode/common/approach_lifeSuccess.lua",
+      "bytes": 974,
+      "sha256": "1653cbd2a4324f380e01954e6f17f79b84609fd2d086382bc236b746adaa1ba3"
+    },
+    {
+      "file": "Lua/Common/approach_on_failed_path.lua",
+      "bytes": 1617,
+      "sha256": "db2096ac6fcdad556e2ad406476784a7c33f81210c9c8c5b07a695d37456ac9a"
+    },
+    {
+      "file": "OriginalBytecode/common/approach_on_failed_path.lua",
+      "bytes": 1370,
+      "sha256": "ee349b3da31139ad29934bd08ef4313d976fdcb5d5003389fd48dc296168ef6b"
+    },
+    {
+      "file": "Lua/Common/approach_setting_direction.lua",
+      "bytes": 2009,
+      "sha256": "42ac31955a3711dfeb016b0f732bea0f57bc00c0b737b31a267243b68f82a6bd"
+    },
+    {
+      "file": "OriginalBytecode/common/approach_setting_direction.lua",
+      "bytes": 1686,
+      "sha256": "4f435e020b68a4130c3c34be521e40c8835aaffa50e4a4ddb33f3f5161515591"
+    },
+    {
+      "file": "Lua/Common/approach_target.lua",
+      "bytes": 1409,
+      "sha256": "0db66567175aa91c06eb0f1587db72da06ba746849c1dc33d2b16b6db1fe9245"
+    },
+    {
+      "file": "OriginalBytecode/common/approach_target.lua",
+      "bytes": 1219,
+      "sha256": "62373e01aae3baa11a41cf31000efa75024b64e4ddabdf4a11c3e8bb62385bd4"
+    },
+    {
+      "file": "Lua/Common/approach_target_parallelMov.lua",
+      "bytes": 1660,
+      "sha256": "55baf87288ecdfcc301e1d858c4529d2788fc01638ecd92a303b98e2bcdb1f8b"
+    },
+    {
+      "file": "OriginalBytecode/common/approach_target_parallelMov.lua",
+      "bytes": 1433,
+      "sha256": "6f0df038856e9e306265f300351def71989c47f0b4e5cc9b3b9cbb64c12cb369"
+    },
+    {
+      "file": "Lua/Common/attack.lua",
+      "bytes": 1346,
+      "sha256": "a998c146b5add2c497a2f5f6ad30eae50543c062da193754e9f031b506ce2710"
+    },
+    {
+      "file": "OriginalBytecode/common/attack.lua",
+      "bytes": 1128,
+      "sha256": "d904b42450c724a92551480eff1c354244e41e0b893bab0bdbace54dedd2abd1"
+    },
+    {
+      "file": "Lua/Common/attack3.lua",
+      "bytes": 2407,
+      "sha256": "80fb6417586001f91f25f57a7283c8bc4a937bfbf9177efbe61612cd11b8625f"
+    },
+    {
+      "file": "OriginalBytecode/common/attack3.lua",
+      "bytes": 1964,
+      "sha256": "57f64b6e56840e50d8176e2c11c457c25e872f5cb40b60521ff858aad299e8a4"
+    },
+    {
+      "file": "Lua/Common/attack_endure.lua",
+      "bytes": 1796,
+      "sha256": "4528c5507a16bdac49511b5b36f30766ecee8b86bee4954592629261b8f4edbe"
+    },
+    {
+      "file": "OriginalBytecode/common/attack_endure.lua",
+      "bytes": 1424,
+      "sha256": "69d4f4416f2738b36cdeaa22f185896fbadd5bf7c449dc391165db69184308d5"
+    },
+    {
+      "file": "Lua/Common/attack_immediate_action.lua",
+      "bytes": 1910,
+      "sha256": "68e97d6380bd491a389274bfa7f1271d8a09921e23dff15e92534832d6b095c9"
+    },
+    {
+      "file": "OriginalBytecode/common/attack_immediate_action.lua",
+      "bytes": 1475,
+      "sha256": "a3e58f4488f32810343b9738a0af50bc1907176afb20d4a8d3b5229b08c809ce"
+    },
+    {
+      "file": "Lua/Common/attack_non_cancel.lua",
+      "bytes": 1742,
+      "sha256": "2f6f4f189c7509a2cf54920e2835bc942506dacb64dd8f552d0d1324cc00db01"
+    },
+    {
+      "file": "OriginalBytecode/common/attack_non_cancel.lua",
+      "bytes": 1343,
+      "sha256": "0389a591487970e9af3ff501a42c4f728654543f912ff6922beb40311c6ec038"
+    },
+    {
+      "file": "Lua/Common/attack_stab_counter.lua",
+      "bytes": 1866,
+      "sha256": "48f9198f6678c97703f857eb536b2a483287d4e6207d18cf4974214ac2be9cb2"
+    },
+    {
+      "file": "OriginalBytecode/common/attack_stab_counter.lua",
+      "bytes": 1459,
+      "sha256": "60188ac69cccde3274e1b4f0aba358d02f660a17aa339efe96c03b51c8de8dcb"
+    },
+    {
+      "file": "Lua/Common/attack_tunable_spin.lua",
+      "bytes": 1764,
+      "sha256": "cb20cc6986bdc1c89dc9210fe8537fd9dd18fb906f472df1980899dc6b65301e"
+    },
+    {
+      "file": "OriginalBytecode/common/attack_tunable_spin.lua",
+      "bytes": 1353,
+      "sha256": "ebbd706bc9cff08f89c7c8b52988165d8129fba9d2ee463a8f2936853a9aa0a4"
+    },
+    {
+      "file": "Lua/Common/back_to_home_on_failed_path.lua",
+      "bytes": 1202,
+      "sha256": "4a2f3b9682b60ab78d4dc8cb791e26890d8d9b1450042b043fafb2d5dfb52986"
+    },
+    {
+      "file": "OriginalBytecode/common/back_to_home_on_failed_path.lua",
+      "bytes": 1145,
+      "sha256": "a2daa2a5179203f2ec1675ebd02c7c36ae80c64ea5105fe9b65ea799d71450bb"
+    },
+    {
+      "file": "Lua/Common/back_to_home_with_parry.lua",
+      "bytes": 1410,
+      "sha256": "c09dd5d7c4e91bfcf45d7192e3d358366733152ffdbf16b6b08a7644a4d328da"
+    },
+    {
+      "file": "OriginalBytecode/common/back_to_home_with_parry.lua",
+      "bytes": 1403,
+      "sha256": "368e49e41fbb797e73375827383ccbba1705b53e79e5e7741da5748946ef1afb"
+    },
+    {
+      "file": "Lua/Common/call_team.lua",
+      "bytes": 1517,
+      "sha256": "61adcae74ea93fc5ee70a070b8ae37aabba3a2ae3e627279dead842688da6a83"
+    },
+    {
+      "file": "OriginalBytecode/common/call_team.lua",
+      "bytes": 1518,
+      "sha256": "3a97efeb9f52b2616a308875887a3a1ce6451207314f343af3d3080883778a3c"
+    },
+    {
+      "file": "Lua/Common/clear_target.lua",
+      "bytes": 1109,
+      "sha256": "5c209029b9a0e021c68265f4e3cff1536f82fa4ae4c4c8780f8c2e03553c1972"
+    },
+    {
+      "file": "OriginalBytecode/common/clear_target.lua",
+      "bytes": 1277,
+      "sha256": "54a884351b8fcf24a3d7cfb8a671e50b30774be97e1ba654f5c2d55fd86ddc47"
+    },
+    {
+      "file": "Lua/Common/combo_attack.lua",
+      "bytes": 1542,
+      "sha256": "c6fdfcbe28ca6e7091167e9689c1312af84e7d6a6f36df1a6b6b2d37ee84fed8"
+    },
+    {
+      "file": "OriginalBytecode/common/combo_attack.lua",
+      "bytes": 1234,
+      "sha256": "b7c3ad522be15cfde3f39c6fb2cd3486c2786412ee2c786203e4d90965310270"
+    },
+    {
+      "file": "Lua/Common/combo_attack_success_angle180.lua",
+      "bytes": 1503,
+      "sha256": "47da5089224fc04d21cedcaf3f40133331ee6f2ceee680942a999e5f23f3a47a"
+    },
+    {
+      "file": "OriginalBytecode/common/combo_attack_success_angle180.lua",
+      "bytes": 1181,
+      "sha256": "1c9741236dd1fcdacc0b1d81e395a8d4095b8fcacdd4f58b1301be193294e748"
+    },
+    {
+      "file": "Lua/Common/combo_attack_tunable_spin.lua",
+      "bytes": 1816,
+      "sha256": "232f9d6d06a13a3b410a53977b9c786c1b1dcea3e65cb0dc27763a7afdab8ad3"
+    },
+    {
+      "file": "OriginalBytecode/common/combo_attack_tunable_spin.lua",
+      "bytes": 1372,
+      "sha256": "3a8242d56400c00886d427267ad23454c68b45a7d52e24b6e17a38f309f3b068"
+    },
+    {
+      "file": "Lua/Common/combo_final.lua",
+      "bytes": 1433,
+      "sha256": "8b4ebcf2342984afcadfafacb7f2f3b1bb86113801f1ed6038c89ddc9f5c4e7a"
+    },
+    {
+      "file": "OriginalBytecode/common/combo_final.lua",
+      "bytes": 1184,
+      "sha256": "87fd7642117273f2c63713761654094e63e7e608047fbf54bca8f4d208bebe88"
+    },
+    {
+      "file": "Lua/Common/combo_repeat.lua",
+      "bytes": 1504,
+      "sha256": "3e37f4bac8782d03ca784548de116b7a4b6901dd33d7aef0cbb860bc78e2ca3a"
+    },
+    {
+      "file": "OriginalBytecode/common/combo_repeat.lua",
+      "bytes": 1225,
+      "sha256": "fb41a510856e994c7dad67046e83a7c0715b6fa88840b819522e682196d95aca"
+    },
+    {
+      "file": "Lua/Common/combo_repeat_success_angle180.lua",
+      "bytes": 1619,
+      "sha256": "bc2c87423fe26171308fef77b07f597154d4205a78c774a02d48a34cdb8607d2"
+    },
+    {
+      "file": "OriginalBytecode/common/combo_repeat_success_angle180.lua",
+      "bytes": 1269,
+      "sha256": "53565bbf0d8078040fcad990d8f48a7595762bf481ad21761a08fe12953c4ed3"
+    },
+    {
+      "file": "Lua/Common/combo_tunable_success_angle180.lua",
+      "bytes": 1902,
+      "sha256": "8a2e6dd79194da7bda3f1d3114a16dec6e33cca5e5b0c3a5d2cef03c870451a0"
+    },
+    {
+      "file": "OriginalBytecode/common/combo_tunable_success_angle180.lua",
+      "bytes": 1416,
+      "sha256": "764c43a69a53f2d8e8003bf3619c99f1b7f6df2af107e1ec55b15b7117d2849e"
+    },
+    {
+      "file": "Lua/Common/come_down.lua",
+      "bytes": 1169,
+      "sha256": "fa66cc5ec43f01d3b8d1818da6801b0fff1e7d4cc947007a2d5e8c15178a5700"
+    },
+    {
+      "file": "OriginalBytecode/common/come_down.lua",
+      "bytes": 1221,
+      "sha256": "3e8ad4ac91a5971e12c4d0fd70eff5b0598f4c94f6954451676a5afbf76ebbdb"
+    },
+    {
+      "file": "Lua/Common/common_attack.lua",
+      "bytes": 304,
+      "sha256": "81e39f4465415a2475a83dbfee5990bc4b13e7a89387180ae6fe82224320fc19"
+    },
+    {
+      "file": "OriginalBytecode/common/common_attack.lua",
+      "bytes": 451,
+      "sha256": "33b72d8a27591e8a5798661027f22787ea06e3a8c4ac1445e11f4fdfdae8336c"
+    },
+    {
+      "file": "Lua/Common/common_battle_func.lua",
+      "bytes": 45241,
+      "sha256": "6d41a712cb751ca4c8d8b18b6859f4f2b74744c3c0391c08c91c1a6a080542be"
+    },
+    {
+      "file": "OriginalBytecode/common/common_battle_func.lua",
+      "bytes": 33018,
+      "sha256": "9b95e962bec5ef65b179c0aa8230e1ccf11434ab71f85d20adb0fbbf0187dd5d"
+    },
+    {
+      "file": "Lua/Common/common_enemy.lua",
+      "bytes": 20738,
+      "sha256": "8d1ea891bf2682d042f128965d71c2933b14d838ab1f56f2130705f8b8b90d6b"
+    },
+    {
+      "file": "OriginalBytecode/common/common_enemy.lua",
+      "bytes": 14079,
+      "sha256": "decf9cc91ebc4cc296a85239696de438c962ce8a47aa7c8a67004c18257b950e"
+    },
+    {
+      "file": "Lua/Common/common_enemy_function.lua",
+      "bytes": 11031,
+      "sha256": "e75718ba650640e86a6643c13f4048e237a07f497e44e07f381124c0bb2638e2"
+    },
+    {
+      "file": "OriginalBytecode/common/common_enemy_function.lua",
+      "bytes": 6860,
+      "sha256": "a77558df67b5f57fce15cd03d729d31afc923c91bb2c5e77cd047b6fee7bb62b"
+    },
+    {
+      "file": "Lua/Common/common_func.lua",
+      "bytes": 15290,
+      "sha256": "84fece18ff8a04199147b8ea76750911d14e12ebfadcc1fea7ab7d40bf3ba201"
+    },
+    {
+      "file": "OriginalBytecode/common/common_func.lua",
+      "bytes": 9133,
+      "sha256": "8c1498952c647435b8df36747b5f1cb94905825f77390fc5b105ff6d448c45d9"
+    },
+    {
+      "file": "Lua/Common/common_func2.lua",
+      "bytes": 38330,
+      "sha256": "c6e72ac2e625eebceaae4f670d4ba3b41ef60e7b7344d3296279841ac127cd2d"
+    },
+    {
+      "file": "OriginalBytecode/common/common_func2.lua",
+      "bytes": 27815,
+      "sha256": "ef80a9739fbcdf31553043edc759f90848208e7bbcf207f661b98844cdd6b125"
+    },
+    {
+      "file": "Lua/Common/common_func_FDP.lua",
+      "bytes": 9430,
+      "sha256": "02c3570f396541b5042b93ecede83d493a3073d547ce0c7b3b52307277fdee7d"
+    },
+    {
+      "file": "OriginalBytecode/common/common_func_FDP.lua",
+      "bytes": 6615,
+      "sha256": "9dfbf8ff14463dea1856cd4dae1c6c2f9fded555cd825cc375a15e9f37665fc2"
+    },
+    {
+      "file": "Lua/Common/common_func_NTC.lua",
+      "bytes": 23450,
+      "sha256": "70402be5d2ca7f25cb074dcae28ee58aec034847068d98e1f83da04d8cafa6d2"
+    },
+    {
+      "file": "OriginalBytecode/common/common_func_NTC.lua",
+      "bytes": 14550,
+      "sha256": "bd6930b1a961e78d5f4eca2cf459918330a828562e331e49939cf894fe41c4bb"
+    },
+    {
+      "file": "Lua/Common/common_logic_func.lua",
+      "bytes": 29521,
+      "sha256": "e424605ef86338da3174a1d97d42cde3a4f74c0457cdb4a245f88ee2db03f406"
+    },
+    {
+      "file": "OriginalBytecode/common/common_logic_func.lua",
+      "bytes": 16976,
+      "sha256": "d755200fccc2dda7df1d4444c949769653458a027225267a1e5f5c1987fb8739"
+    },
+    {
+      "file": "Lua/Common/common_platoon_func.lua",
+      "bytes": 2004,
+      "sha256": "bc8264acdd2ba6483dbe31712b52ec8b723e8a13046849760ad115a7fa371d50"
+    },
+    {
+      "file": "OriginalBytecode/common/common_platoon_func.lua",
+      "bytes": 868,
+      "sha256": "15113e33c50f144062ca8e204874bac3ba7658f1c855c0d07b97e4767b6a1c5b"
+    },
+    {
+      "file": "Lua/Common/continue_attack.lua",
+      "bytes": 1469,
+      "sha256": "59590596d222bd0099cae1267a4be768aea7dbee67231fe890d7eecd573b234b"
+    },
+    {
+      "file": "OriginalBytecode/common/continue_attack.lua",
+      "bytes": 1399,
+      "sha256": "855d4c9e3098d74c0a8ea618e8d968a10436b99a3799358f8459419ff0e6c703"
+    },
+    {
+      "file": "Lua/Common/continue_keepdist.lua",
+      "bytes": 3057,
+      "sha256": "78b3146cb340703feb384d38d1caa8790a965eb29316efe7937f5f4c69b8a9d6"
+    },
+    {
+      "file": "OriginalBytecode/common/continue_keepdist.lua",
+      "bytes": 2202,
+      "sha256": "4f46923935e82ed5141faedeb4dc37a181c2cb5568b25864236dc444e06fcd71"
+    },
+    {
+      "file": "Lua/Common/door_act.lua",
+      "bytes": 781,
+      "sha256": "9b251b8cc798b3cd4857cc798b49e17f02e01f56509777a95f0d9b08f3b2a422"
+    },
+    {
+      "file": "OriginalBytecode/common/door_act.lua",
+      "bytes": 941,
+      "sha256": "cd2c78800e975442d6034697a0d6e5c70606498e5207f2ab341ad264a9eb9def"
+    },
+    {
+      "file": "Lua/Common/enemy_attack.lua",
+      "bytes": 3039,
+      "sha256": "b7c5d88fa9c8c1e92a29163eafc22b5918480a6ac1dfdbd2ffe69e280bcb8519"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_attack.lua",
+      "bytes": 2575,
+      "sha256": "3e00ba68ab372da2204f2ab55cc881e670f286d530562cbeece25cca807ff2ce"
+    },
+    {
+      "file": "Lua/Common/enemy_chain_attack.lua",
+      "bytes": 1479,
+      "sha256": "407fa437ef05629e7c7554dec467c51d532ee49bc12505d919de50314dd6dd3e"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_chain_attack.lua",
+      "bytes": 1274,
+      "sha256": "23e3f642b28c8bfddb88037a968cfe934ae0714f5ac5c31e224d43677f8e39d0"
+    },
+    {
+      "file": "Lua/Common/enemy_common_SubGoal.lua",
+      "bytes": 11897,
+      "sha256": "6d60317dde9f893ca08d33a3c786679453f5a52396ea7c83427b58e8081ea0eb"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_common_SubGoal.lua",
+      "bytes": 7547,
+      "sha256": "9e29a2a917f99cf55646655a7dc83f4ff33d7f2eeef2fc18435fd495aa5f4dcb"
+    },
+    {
+      "file": "Lua/Common/enemy_derive_attack.lua",
+      "bytes": 5659,
+      "sha256": "4fd267b1ae3246fced3eba1984b423a6fb47a1ba06666998a6ae5cd98db67c41"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_derive_attack.lua",
+      "bytes": 4231,
+      "sha256": "252211ea373992c1d1c6a5730f827a31b2432da13138f2a0136dff90f843083b"
+    },
+    {
+      "file": "Lua/Common/enemy_flexible_approach.lua",
+      "bytes": 6491,
+      "sha256": "b643550f66973e97a167c611784b0a12ab40c500756c7d2f01ed1e543dec3763"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_flexible_approach.lua",
+      "bytes": 4226,
+      "sha256": "1d7e071c43e105e37afe988fc8b56c6806dfd64455fc5c99ee9dd4c3f94f892f"
+    },
+    {
+      "file": "Lua/Common/enemy_handy_attack.lua",
+      "bytes": 4769,
+      "sha256": "59f14dc311bd93ab39be756e57b4a044884385ddbd502a9832cb62925ef58cf3"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_handy_attack.lua",
+      "bytes": 3426,
+      "sha256": "0c8e95e0957a2292a708b552278520c42c70f2203b96c1fc656a406fe24a8a41"
+    },
+    {
+      "file": "Lua/Common/enemy_keepdist.lua",
+      "bytes": 5536,
+      "sha256": "73d1562338db694dfd29b17c13123b5f3defe05bf3a22f6d379751b7bd623fa8"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_keepdist.lua",
+      "bytes": 3863,
+      "sha256": "36b121d68e8178936d4f3d212800de249592f62c186b51d4d83336f03fabdbd0"
+    },
+    {
+      "file": "Lua/Common/enemy_multi_attack.lua",
+      "bytes": 1479,
+      "sha256": "728d761700e4dbdd3215b3bbe6a28c95c2811338fdf0b1a2f8b71a85a6f71cf6"
+    },
+    {
+      "file": "OriginalBytecode/common/enemy_multi_attack.lua",
+      "bytes": 1274,
+      "sha256": "b71ab40c3765a7a55724e58ae35bb9e14abc14547d2f3ae63d7d27ceebd50691"
+    },
+    {
+      "file": "Lua/Common/event_list.lua",
+      "bytes": 1189,
+      "sha256": "e337dcc491975c12e4a92ad25146497febb92fd7eb1c94dac5ba2c1c8e976d25"
+    },
+    {
+      "file": "OriginalBytecode/common/event_list.lua",
+      "bytes": 1875,
+      "sha256": "7903ed0a902623bc892a7505a0247b31be6c84dc8c1438695abd72f6bbf768ac"
+    },
+    {
+      "file": "Lua/Common/fall.lua",
+      "bytes": 1293,
+      "sha256": "e22f7f3456e0ba316d0d427eeec0a46e558a0854c1e7616403d306d9497e0112"
+    },
+    {
+      "file": "OriginalBytecode/common/fall.lua",
+      "bytes": 1272,
+      "sha256": "88aeaa8ea88d9026f7acd0f583618f7b95c6fbd05f405881b32f899bff274a17"
+    },
+    {
+      "file": "Lua/Common/flexible_sideway.lua",
+      "bytes": 3343,
+      "sha256": "e429a728b54ac17e2b2ccb35ff03470edbe1e3cee7d810ec3b237a6eb774cd4b"
+    },
+    {
+      "file": "OriginalBytecode/common/flexible_sideway.lua",
+      "bytes": 2173,
+      "sha256": "afb1a5f3f11be18ea24606c906a80821ca68e2787f4dcf0a44c6f551176a408c"
+    },
+    {
+      "file": "Lua/Common/gaurd_break_attack.lua",
+      "bytes": 1443,
+      "sha256": "c25aba90a4166b8fbbff7576d313f2c715fc1728bf9ba1d1d2bc797e07b60bf4"
+    },
+    {
+      "file": "OriginalBytecode/common/gaurd_break_attack.lua",
+      "bytes": 1178,
+      "sha256": "1ba745c88f8a36e6a81c719ad62c474428a5d1d48047a579b995502642d50861"
+    },
+    {
+      "file": "Lua/Common/gaurd_break_tunable.lua",
+      "bytes": 1772,
+      "sha256": "0bc17bb717fa6f442d1950415a70ed80a2b875760fbf3867c9b06b782a34e63e"
+    },
+    {
+      "file": "OriginalBytecode/common/gaurd_break_tunable.lua",
+      "bytes": 1365,
+      "sha256": "b6bd07e14badf2c4a9f573183ca85931c79983c83eae0793818ca713263b8695"
+    },
+    {
+      "file": "Lua/Common/goal_list.lua",
+      "bytes": 21878,
+      "sha256": "ae6489f87c03e7750344397e4186f3e261886db1748028cbe80122e43351b888"
+    },
+    {
+      "file": "OriginalBytecode/common/goal_list.lua",
+      "bytes": 30176,
+      "sha256": "de1b2cf95d44edd8a20c3d06f123a44dcf37ab3c1cd609d7da83ecfbedff2131"
+    },
+    {
+      "file": "Lua/Common/guard_break_combo.lua",
+      "bytes": 1286,
+      "sha256": "f1f9cb2551bf904775646c8b7262427e7a5ebda85be251e18c1d5f1fc686383c"
+    },
+    {
+      "file": "OriginalBytecode/common/guard_break_combo.lua",
+      "bytes": 1159,
+      "sha256": "91119c1dd8948aa76d084f91ad8fa2afde1197ee1466738b25bff16bf7eac1bc"
+    },
+    {
+      "file": "Lua/Common/if.lua",
+      "bytes": 1113,
+      "sha256": "a41ebf47259d2e138094a413d7af763ac689d9ec725afedfe59754ab890e3554"
+    },
+    {
+      "file": "OriginalBytecode/common/if.lua",
+      "bytes": 1181,
+      "sha256": "d4f1eee368ca3200d1637bbf965faaa2b19af26cf6a743d95a6c14a08af29717"
+    },
+    {
+      "file": "Lua/Common/keep_dist_yaxis.lua",
+      "bytes": 1677,
+      "sha256": "cf5a4ae7a942114f9d2b67de2e825abacbc520a2480d374ac760860a80681ca0"
+    },
+    {
+      "file": "OriginalBytecode/common/keep_dist_yaxis.lua",
+      "bytes": 1387,
+      "sha256": "73776215e6fae391271cb91526b0a2420abe20429d973b0f564982e684bf6814"
+    },
+    {
+      "file": "Lua/Common/kugutsu_act.lua",
+      "bytes": 3274,
+      "sha256": "7e190745463812d6d847f037fd1e89b2ddc2952e33799a3d814e40fc2304837f"
+    },
+    {
+      "file": "OriginalBytecode/common/kugutsu_act.lua",
+      "bytes": 2251,
+      "sha256": "7a5def680f4f2fe9f2b6080fdcd81abec8064aa3dae8417e0dc5fcb6b47d3140"
+    },
+    {
+      "file": "Lua/Common/ladder_act.lua",
+      "bytes": 3959,
+      "sha256": "a442e6213dd4dfb53947f0216c0a5527267b3bbe9ca693e0fa15a37db40bb6f4"
+    },
+    {
+      "file": "OriginalBytecode/common/ladder_act.lua",
+      "bytes": 2967,
+      "sha256": "0cde6974169d2cc7ae0f12640c066ce617ea649fdab6bcf76947cd5a8ced300b"
+    },
+    {
+      "file": "Lua/Common/landing.lua",
+      "bytes": 3872,
+      "sha256": "b21fd408a0076cace9012434e80736a607be622d0ce2251ef0ac8bc637b8b83a"
+    },
+    {
+      "file": "OriginalBytecode/common/landing.lua",
+      "bytes": 4064,
+      "sha256": "0ff93bf9ea2f80aaf1003bf48e13272e603e783fce6cf135bb092e95e29569de"
+    },
+    {
+      "file": "Lua/Common/Leave_lifeSuccess.lua",
+      "bytes": 704,
+      "sha256": "6b3cfbc7a2c785e85594a83fec090dd6fc8e1ed7d9d9198a0b0245a8b19b96ee"
+    },
+    {
+      "file": "OriginalBytecode/common/Leave_lifeSuccess.lua",
+      "bytes": 824,
+      "sha256": "8e8a4e38f003e23b757d4fe860c7b6d8f23b5d7aee6d767768242405669702ac"
+    },
+    {
+      "file": "Lua/Common/logic_list.lua",
+      "bytes": 3531,
+      "sha256": "1c78f10f816c576dc9f864c8c51bb2e8fe7a59efbd9cccaff235dff26e06084c"
+    },
+    {
+      "file": "OriginalBytecode/common/logic_list.lua",
+      "bytes": 5132,
+      "sha256": "ab1dd3c56d695356a48fef35e9baea0238d423be3caff115e553b1222972443d"
+    },
+    {
+      "file": "Lua/Common/move_movepoint_air.lua",
+      "bytes": 669,
+      "sha256": "238b7a6c2802caf116c72e910a8a09e2cd81992f828c335289dd17506a671556"
+    },
+    {
+      "file": "OriginalBytecode/common/move_movepoint_air.lua",
+      "bytes": 739,
+      "sha256": "84d0eed3bc0059858203771015e0edb7d0085229949c641d83fd6564e33bd683"
+    },
+    {
+      "file": "Lua/Common/move_to_point.lua",
+      "bytes": 4182,
+      "sha256": "06dc7605f773460e0a0e24aeaf9238b23972a62fc24de722ba4b401319465a4d"
+    },
+    {
+      "file": "OriginalBytecode/common/move_to_point.lua",
+      "bytes": 3074,
+      "sha256": "2bf47a469057dc0de0f4e444025b9d98a6415256b155f0b13ac7f6133e258ad9"
+    },
+    {
+      "file": "Lua/Common/non_battle_act.lua",
+      "bytes": 12123,
+      "sha256": "58c6eab3a83dee502ea61d5056e296ed0ee0e97b53f85da046272f2ac57a5d87"
+    },
+    {
+      "file": "OriginalBytecode/common/non_battle_act.lua",
+      "bytes": 6694,
+      "sha256": "e2c69cde89329db3a22bb766dffd1e1f193454a5d5d35bb059fe51752148e7f3"
+    },
+    {
+      "file": "Lua/Common/nonspinning_attack.lua",
+      "bytes": 1470,
+      "sha256": "6ace6103d08a095592df0d346b5aa381f3305389825e5fa0b847149172f8758b"
+    },
+    {
+      "file": "OriginalBytecode/common/nonspinning_attack.lua",
+      "bytes": 1183,
+      "sha256": "bd6a625a7738c12622a91ec1b43f6be080959ac83bb76e883a1520ac5be1a486"
+    },
+    {
+      "file": "Lua/Common/nonspinning_combo_attack.lua",
+      "bytes": 1519,
+      "sha256": "98ad3165e5085a7287163bab3afcb2c723f11b67ec9f388ad1eb63df7d61d03e"
+    },
+    {
+      "file": "OriginalBytecode/common/nonspinning_combo_attack.lua",
+      "bytes": 1208,
+      "sha256": "8609d247637f7a5c2c11fe30534f02435b2844c5535621d2c29bad2d4757ff33"
+    },
+    {
+      "file": "Lua/Common/nonspinning_combo_final.lua",
+      "bytes": 1570,
+      "sha256": "9e2ec4d7a962c1fc485f76dd7bc318eddd154e3bbb8e6df139d522baed392bd6"
+    },
+    {
+      "file": "OriginalBytecode/common/nonspinning_combo_final.lua",
+      "bytes": 1248,
+      "sha256": "b4099b63afb9ef403785b7a9b7878ac8e0f11e626bfe8bb60a4e935d036498b4"
+    },
+    {
+      "file": "Lua/Common/nonspinning_combo_repeat.lua",
+      "bytes": 1580,
+      "sha256": "d25f86d2450163fd36e2a533fb82b3b3b1bf704b450d9ff1ed9b35f42d360fd7"
+    },
+    {
+      "file": "OriginalBytecode/common/nonspinning_combo_repeat.lua",
+      "bytes": 1253,
+      "sha256": "5df78ae3a84b4728619e7e2ee742ad7c5382619901631493b9801c80b41f139d"
+    },
+    {
+      "file": "Lua/Common/normal.lua",
+      "bytes": 4655,
+      "sha256": "979b6a84d2f3dc1a7b876712716f206d3b6912f92f4c73ede61276607d6da64e"
+    },
+    {
+      "file": "OriginalBytecode/common/normal.lua",
+      "bytes": 2288,
+      "sha256": "7b00fa052139bcf9328f3db800f88de835466211f45906f19dc35be1d65a712c"
+    },
+    {
+      "file": "Lua/Common/npc_subgoals.lua",
+      "bytes": 1962,
+      "sha256": "31f19c8b496b9a682d16698df8bf132b3ce896800ea567782e624aa0a74b4ccc"
+    },
+    {
+      "file": "OriginalBytecode/common/npc_subgoals.lua",
+      "bytes": 1932,
+      "sha256": "90120c43ae3cabfe16aeb50515474c4f41c3d541bc019cc132ef62f49b02af8d"
+    },
+    {
+      "file": "Lua/Common/obj_act.lua",
+      "bytes": 847,
+      "sha256": "daebbb4b8b3fc3e2cc4b3526d033ff99d9cab69402fee89d0f4c53c70d887093"
+    },
+    {
+      "file": "OriginalBytecode/common/obj_act.lua",
+      "bytes": 974,
+      "sha256": "45a615c8728b43ab79d159196e7225ef92b006d0195915089f070c20a14a9676"
+    },
+    {
+      "file": "Lua/Common/pursuit.lua",
+      "bytes": 1354,
+      "sha256": "265974d67374e200e2cc6ec5ab34ac01a2af0a363e46fa523d1e0fd25780250c"
+    },
+    {
+      "file": "OriginalBytecode/common/pursuit.lua",
+      "bytes": 1124,
+      "sha256": "1d1f27ae626705ce97d04707b4e28af70b1aa46f0287e75e77b9dbe7d0892fb8"
+    },
+    {
+      "file": "Lua/Common/route_move.lua",
+      "bytes": 2129,
+      "sha256": "2bc5d47e7c1a6fb5a935081b44d49daffb32bb586460891dc92f763bc49f08c7"
+    },
+    {
+      "file": "OriginalBytecode/common/route_move.lua",
+      "bytes": 1899,
+      "sha256": "a3cbf0d82cbe794bd5c6d1f9dc1a1688fced73c8ac311f64872fa9dc8a1d1da1"
+    },
+    {
+      "file": "Lua/Common/set_number_realtime.lua",
+      "bytes": 620,
+      "sha256": "19a48062c65170c3b5761d35abce21aae7b561d71cab91e79e180d88d3db7613"
+    },
+    {
+      "file": "OriginalBytecode/common/set_number_realtime.lua",
+      "bytes": 689,
+      "sha256": "f7315d822283b8ae2b953048dcada25d3997b26e451091366411f6421199d49f"
+    },
+    {
+      "file": "Lua/Common/set_timer_realtime.lua",
+      "bytes": 616,
+      "sha256": "927bd1d24a9d51e945479bc407b06e5ef8794d5d8698075a11f221bdd3e56772"
+    },
+    {
+      "file": "OriginalBytecode/common/set_timer_realtime.lua",
+      "bytes": 687,
+      "sha256": "8a36525d58b1985b6b9aa5ad19f1ac961c770d572be10e8444c68a662a7ed3aa"
+    },
+    {
+      "file": "Lua/Common/specialTurn.lua",
+      "bytes": 1070,
+      "sha256": "fbec4639051a5397dfdfb5157e04cc340517591fea6544eafae55215ce3be764"
+    },
+    {
+      "file": "OriginalBytecode/common/specialTurn.lua",
+      "bytes": 1189,
+      "sha256": "8838ee2d67d09163fbf4b19ede4ae86d44a1b6a7c67be6d084a6f01f7d3e317a"
+    },
+    {
+      "file": "Lua/Common/step.lua",
+      "bytes": 940,
+      "sha256": "548b4d25499ac71e9575e52b0f48bba298c7c3b4fd322b9e9dbe542cdab6b7e0"
+    },
+    {
+      "file": "OriginalBytecode/common/step.lua",
+      "bytes": 989,
+      "sha256": "1334b9eae5c38b01b95856bd1b308d3235a900612a63afb03afb549dbc00514f"
+    },
+    {
+      "file": "Lua/Common/step_safety.lua",
+      "bytes": 2844,
+      "sha256": "4309d5549a8fc66275f43bdcd82ffef7459416d5cf01e579de97311f4244a3f1"
+    },
+    {
+      "file": "OriginalBytecode/common/step_safety.lua",
+      "bytes": 2136,
+      "sha256": "19e894bbd9649d792184b3dcb0a7b7257d3cc007db87ddad8774803e33ac4532"
+    },
+    {
+      "file": "Lua/Common/table_ai_common.lua",
+      "bytes": 42808,
+      "sha256": "466cd3e6ffd671ff9a9f905a236b9e4e524db411ed814d7102c9e544cfcacd4e"
+    },
+    {
+      "file": "OriginalBytecode/common/table_ai_common.lua",
+      "bytes": 31924,
+      "sha256": "1eecee8f5205b46086687d53ca2719f0f78292fe3e1a67d5caeaeb7b0876c702"
+    },
+    {
+      "file": "Lua/Common/team_call_help.lua",
+      "bytes": 1213,
+      "sha256": "9fe94394678e7953cc4da79abb077a0c42ffc5f197e6f452a5619fa90965d3cd"
+    },
+    {
+      "file": "OriginalBytecode/common/team_call_help.lua",
+      "bytes": 1254,
+      "sha256": "92a4fd35af01fa93e972abca8bbbb4020dd637c9e0c43fadbb8550021dddb1a6"
+    },
+    {
+      "file": "Lua/Common/team_reply_help.lua",
+      "bytes": 3651,
+      "sha256": "9cce42e49485e6fb41a54eb7e969e1fea017a3d7446b725243569a858c1c2134"
+    },
+    {
+      "file": "OriginalBytecode/common/team_reply_help.lua",
+      "bytes": 1998,
+      "sha256": "ffc670a4de795fe766d3679a30274e3a68b342b2e3182e93419b5353eb869ab7"
+    },
+    {
+      "file": "Lua/Common/top_goal.lua",
+      "bytes": 2863,
+      "sha256": "cb1d57d73ada5edce11ffb61cdbeec8dee1c0425c55422f6066fb87348b3675a"
+    },
+    {
+      "file": "OriginalBytecode/common/top_goal.lua",
+      "bytes": 2225,
+      "sha256": "90ec4bf10c41e0e4f35fc5ecd18f760d2507039d1eecbbddf3b18b5bc63e991e"
+    },
+    {
+      "file": "Lua/Common/turn.lua",
+      "bytes": 1690,
+      "sha256": "87bb6d8a9fbb8898fb14c7c30327cabb5be894866238493ee5e25684f361aaab"
+    },
+    {
+      "file": "OriginalBytecode/common/turn.lua",
+      "bytes": 1691,
+      "sha256": "921909ebda52f0e1d47b8d105488431c6bab5a5b5b545c778d4ad3f4d28c1644"
+    },
+    {
+      "file": "Lua/Common/turnaround.lua",
+      "bytes": 2099,
+      "sha256": "56de6d01b1aa848a4a543b27a9477558ea95751277490baba4883991bb98aab9"
+    },
+    {
+      "file": "OriginalBytecode/common/turnaround.lua",
+      "bytes": 1927,
+      "sha256": "1aadc7406cd19122e41844a2676b7dbd5015c4c6e2c88fa37ea6cd38b0fae3f1"
+    },
+    {
+      "file": "Lua/Common/use_item.lua",
+      "bytes": 636,
+      "sha256": "2ebeffc04e0a17375b2a6a606594d93e22246e6c3c8b240de1d033020108b307"
+    },
+    {
+      "file": "OriginalBytecode/common/use_item.lua",
+      "bytes": 879,
+      "sha256": "8bf88a670cf8a22ae49214c06a7de2fcec7ab17af2a85fa2ec5fabc30bee3023"
+    },
+    {
+      "file": "Lua/Common/wait_on_failed_path.lua",
+      "bytes": 918,
+      "sha256": "e3978e163e284fbd28547ab61df37ef57c9dee58e05aa428081ca08b46e62076"
+    },
+    {
+      "file": "OriginalBytecode/common/wait_on_failed_path.lua",
+      "bytes": 1020,
+      "sha256": "7acbe8ca90abc2eb035fa7dc141630d53526e966a77a9365ca12cb9b0bd6f603"
+    },
+    {
+      "file": "Lua/Common/wait_with_anime.lua",
+      "bytes": 641,
+      "sha256": "bda466b662777779ed740cc0f97360b3e6bffb464ad618d14672ee1c7b8d0cd4"
+    },
+    {
+      "file": "OriginalBytecode/common/wait_with_anime.lua",
+      "bytes": 817,
+      "sha256": "4e8cf5eb0c94ba093863c5a1996d05f6bc7ddc163efd23e752d19037444cbe46"
+    },
+    {
+      "file": "Lua/Common/walk_around.lua",
+      "bytes": 1572,
+      "sha256": "bc32147a6e3bc02d3e105b8c03209db839d6f557acf1c8c33727ed1a71f4b60a"
+    },
+    {
+      "file": "OriginalBytecode/common/walk_around.lua",
+      "bytes": 1521,
+      "sha256": "b699f80d3a517ce12d6ebb3aa65a5052922ec1c242bcacd5c8652cf29856379a"
+    },
+    {
+      "file": "Lua/Common/walk_around_on_failed_path.lua",
+      "bytes": 1688,
+      "sha256": "3c1f582b27bc44d2fd296188f327cb2b28321dfb4c7344aafdbc0379535096dd"
+    },
+    {
+      "file": "OriginalBytecode/common/walk_around_on_failed_path.lua",
+      "bytes": 1737,
+      "sha256": "fec4e5ad47c26fa6dce7f306128069d67993e949a61a14dd69b5b6c1179bdfe4"
+    },
+    {
+      "file": "Lua/Common/weapon_change.lua",
+      "bytes": 770,
+      "sha256": "b6dabe44df14ab6ef9e3c7e9f3a9a96e5305590ed1b70f192f139fe2acd0d38c"
+    },
+    {
+      "file": "OriginalBytecode/common/weapon_change.lua",
+      "bytes": 779,
+      "sha256": "9ebc49e0c14926b52fa042e9d68b24df8fb5f472d0758a65fe9ffc3998186c8e"
+    },
+    {
+      "file": "Lua/Common/yousumi_action.lua",
+      "bytes": 4622,
+      "sha256": "1be94839095552bc088986be77246e54e8fe84afd75f50bbeee3624369f2352a"
+    },
+    {
+      "file": "OriginalBytecode/common/yousumi_action.lua",
+      "bytes": 2959,
+      "sha256": "ac9f74410ecf9beaca181ee1cbc3baa8a5997e5fc80a598075cf4937e9555f98"
+    },
+    {
+      "file": "HavokScript/c7100.lua",
+      "bytes": 38441,
+      "sha256": "208955cae67108c313d2e0ec87f38c3807f12afcf8ed66a7aee9f4e219b49659"
+    },
+    {
+      "file": "OriginalBytecode/hks/c7100.hks",
+      "bytes": 89264,
+      "sha256": "4221fdf19a42f78f2f687fa9cd48692ff5bf318d14cbe880fbf3e32fe5bceb3a"
+    },
+    {
+      "file": "HavokScript/c7103.lua",
+      "bytes": 38441,
+      "sha256": "208955cae67108c313d2e0ec87f38c3807f12afcf8ed66a7aee9f4e219b49659"
+    },
+    {
+      "file": "OriginalBytecode/hks/c7103.hks",
+      "bytes": 89264,
+      "sha256": "4221fdf19a42f78f2f687fa9cd48692ff5bf318d14cbe880fbf3e32fe5bceb3a"
+    },
+    {
+      "file": "HavokScript/c7110.lua",
+      "bytes": 38441,
+      "sha256": "208955cae67108c313d2e0ec87f38c3807f12afcf8ed66a7aee9f4e219b49659"
+    },
+    {
+      "file": "OriginalBytecode/hks/c7110.hks",
+      "bytes": 89264,
+      "sha256": "4221fdf19a42f78f2f687fa9cd48692ff5bf318d14cbe880fbf3e32fe5bceb3a"
+    },
+    {
+      "file": "ActionTables/eventnameid.txt",
+      "bytes": 148048,
+      "sha256": "0eb79d3c484fdd80919a38eb651119aff7aeda1eaaa48bc6675dbedb5343dd9f"
+    },
+    {
+      "file": "ActionTables/statenameid.txt",
+      "bytes": 91952,
+      "sha256": "7e1bd75d46cfca6ec18c71d05a442d42574098b9d8cbe412d9ce710ff43f2a0d"
+    },
+    {
+      "file": "ActionTables/variablenameid.txt",
+      "bytes": 13696,
+      "sha256": "3e9de69dfa81db6fd3ab85a0aef540fadb3a0a2ef49c270a4ea88486532db821"
+    },
+    {
+      "file": "HavokBehavior/c7100/7000400_c7100.hkx",
+      "bytes": 11848,
+      "sha256": "68c61e50ba901723e923a1603a6171467b96512c9f2011dceb500841bb2afb5c"
+    },
+    {
+      "file": "HavokBehavior/c7100/7000500_c7100.hkx",
+      "bytes": 21768,
+      "sha256": "5d838ae328e0b3a81e7e0702ddb068a27986306b68bc006af80a22cb706ff7ce"
+    },
+    {
+      "file": "HavokBehavior/c7100/c7100.hkx",
+      "bytes": 3320,
+      "sha256": "f9b509e2e5e13fcf5dd72df30acd03ec7f6c12c0bcfa3fa4c13e415e1b562539"
+    },
+    {
+      "file": "HavokBehavior/c7100/c9997.hkx",
+      "bytes": 399324,
+      "sha256": "24d774f54c25c39b7534ec1fb3b9f951bb7ef9cf71ffd9750e3f6ff4eba5361e"
+    },
+    {
+      "file": "HavokBehavior/c7103/7000400_c7103.hkx",
+      "bytes": 8984,
+      "sha256": "7788df686b1e33add8e088dd684ff566f0df17b139bf89944745603811aeec93"
+    },
+    {
+      "file": "HavokBehavior/c7103/7000500_c7103.hkx",
+      "bytes": 11048,
+      "sha256": "2be63409bdbca70735f61c468d2b3be0019e3e8c36854d7826a1e952f4991778"
+    },
+    {
+      "file": "HavokBehavior/c7103/c7103.hkx",
+      "bytes": 3320,
+      "sha256": "f2dceb00f0a015156908406d534ee0a6e4df9210601a7adcc387137f873b2af2"
+    },
+    {
+      "file": "HavokBehavior/c7103/c9997.hkx",
+      "bytes": 108888,
+      "sha256": "4b4e2e6969eba8db12f128f21ebaf99c97c5b5fc73efd7253b388f8e005649f8"
+    },
+    {
+      "file": "HavokBehavior/c7110/7000400_c7110.hkx",
+      "bytes": 11332,
+      "sha256": "c06ac3cb2f44b67661f4996d1108080224c52c2efaa31a9256dcd557d2dead9d"
+    },
+    {
+      "file": "HavokBehavior/c7110/7000500_c7110.hkx",
+      "bytes": 21768,
+      "sha256": "008411c20c68ea032a464679185022b3683370f347fa762f7771cdda0b694cfd"
+    },
+    {
+      "file": "HavokBehavior/c7110/c7110.hkx",
+      "bytes": 3320,
+      "sha256": "ade6bd9f5ab814969ddffe7ada5fcfc2128f2740c534a836706da451cf7c51ef"
+    },
+    {
+      "file": "HavokBehavior/c7110/c9997.hkx",
+      "bytes": 367244,
+      "sha256": "3216eb24608fb626bfb037830a0d276d810106d316d1f4d67d901e167eef274e"
+    },
+    {
+      "file": "EventsBinary/common.emevd.dcx",
+      "bytes": 16528,
+      "sha256": "7a8a238c986f67e3252381bfd56e8b092cdf3b1a56aaf213eb262b182ebf1537"
+    },
+    {
+      "file": "EventsBinary/common_func.emevd.dcx",
+      "bytes": 21568,
+      "sha256": "e329825639014da57e94bf68201eb23b299ac59a6c310f2434a2abd37681d3b7"
+    },
+    {
+      "file": "EventsBinary/m11_00_00_00.emevd.dcx",
+      "bytes": 16480,
+      "sha256": "82d176a9de8fc78c1ce35d5d25cef0e91a2ebbb23194a43e7d4d6ae05e336e1e"
+    },
+    {
+      "file": "EventsBinary/m11_00_50_80.emevd.dcx",
+      "bytes": 2560,
+      "sha256": "d2227ec3025167d74ae9defdac791bef683863f346117f87d8acf78362fcfc84"
+    },
+    {
+      "file": "EventsBinary/m11_00_70_10.emevd.dcx",
+      "bytes": 2976,
+      "sha256": "20d604bc36a365dd136c2c90678c884980d67aa4823bbba28571790366ea4a9d"
+    },
+    {
+      "file": "EventsBinary/m11_01_00_00.emevd.dcx",
+      "bytes": 19136,
+      "sha256": "2e73ae793be20d4fb96d12da81a8f367e1f8917d95c3efff8d0bcfac8d615d6a"
+    },
+    {
+      "file": "EventsBinary/m11_01_50_60.emevd.dcx",
+      "bytes": 2096,
+      "sha256": "c30394d9cbe860524f184acf07ee2acb8de7dd0f6eead0d923be208b5b1f73f5"
+    },
+    {
+      "file": "EventsBinary/m11_01_54_10.emevd.dcx",
+      "bytes": 2240,
+      "sha256": "41a6afc8ba9edd1a319f80ef30a08210e9a73c2da7fb3253ea0b86063dc81e62"
+    },
+    {
+      "file": "EventsBinary/m11_01_71_00.emevd.dcx",
+      "bytes": 2544,
+      "sha256": "92e785c8f67692438d46e76779c6d9e6cf254dd115aa470c88115d168cecdf71"
+    },
+    {
+      "file": "EventsBinary/m11_01_71_01.emevd.dcx",
+      "bytes": 2656,
+      "sha256": "a5dea22abf0813944408db9793ec9b659b0261f24a352db66b26da5e3e90bd44"
+    },
+    {
+      "file": "EventsBinary/m11_01_74_00.emevd.dcx",
+      "bytes": 1632,
+      "sha256": "a02fdef69de7dcf16036e34528b65e6c044c9d510bebf4d6c69f81cf01fb70a2"
+    },
+    {
+      "file": "EventsBinary/m11_02_00_00.emevd.dcx",
+      "bytes": 14080,
+      "sha256": "405476bd7e90352c40f8dd622a6c948d598cb69465b092db716c55dfaa44e57b"
+    },
+    {
+      "file": "EventsBinary/m11_02_54_00.emevd.dcx",
+      "bytes": 3504,
+      "sha256": "12ad1e78d52899cc2807d848e0115ddbcfa3da642221cd705295916b7b9e5685"
+    },
+    {
+      "file": "EventsBinary/m11_02_54_01.emevd.dcx",
+      "bytes": 3584,
+      "sha256": "d3b2d18b1d77611fe11b89d23b1e0a4bc004461f25cf4b2d285ba702dbba93da"
+    },
+    {
+      "file": "EventsBinary/m11_02_71_10.emevd.dcx",
+      "bytes": 3024,
+      "sha256": "ca4a63f609a8e83d43bdb22ba1d4c67b25cdbaac178002252f43a16aabc1097c"
+    },
+    {
+      "file": "ParamsOriginal/NpcThinkParam.param",
+      "bytes": 151203,
+      "sha256": "27e3c2af08dd7f9b9dbff5e5f4f5f5b21abe990a04ef21fc25dfa055eb2d5c93"
+    },
+    {
+      "file": "ParamsOriginal/NpcParam.param",
+      "bytes": 1176761,
+      "sha256": "31ffd638638d9cd05be43cb7b0c6f1b9b4214f22cd31e1c5aee1671bfe365eaf"
+    },
+    {
+      "file": "ParamsOriginal/BehaviorParam.param",
+      "bytes": 175254,
+      "sha256": "d641d0c861b08a10f9f2c2f78d3fce688fd5d5cdfe13a3cf831608af047da7a5"
+    },
+    {
+      "file": "ParamsOriginal/SpEffectParam.param",
+      "bytes": 3442839,
+      "sha256": "5eb32695d08f5573357f3f05130e282ed40c6d55c921ac9ce90172128e773bbe"
+    },
+    {
+      "file": "README.zh-CN.md",
+      "bytes": 6963,
+      "sha256": "0df64b150fee00a80eaec60f3ce47b067e8dabc58aa3555eb4313458b6f4d654"
+    },
+    {
+      "file": "decision_comparison.json",
+      "bytes": 34656,
+      "sha256": "886a700815eebd92737d2cac6aed6e8577843ca0eae1c7f79c14c1b9e9ebd14d"
+    },
+    {
+      "file": "verification.json",
+      "bytes": 27343,
+      "sha256": "a5342e68ca15bcea42e5f526b6cf7a0d83ba8777eb323d40461ef89f90a44e22"
+    }
+  ]
+}
