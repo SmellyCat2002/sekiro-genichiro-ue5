@@ -10,6 +10,7 @@ EBattleResult BattleRules::Resolve(EBattleAttack Attack, const FBattleDefense& D
     }
     if (Attack == EBattleAttack::Thrust && D.bFacing && D.bMikiri) return EBattleResult::Mikiri;
     if (D.bInvulnerable) return EBattleResult::Miss;
+    if (Attack == EBattleAttack::Grab) return EBattleResult::Hit;
     if (Attack == EBattleAttack::Sweep) return D.bAirborne ? EBattleResult::JumpAvoid : EBattleResult::Hit;
     if (D.bFacing && D.bDeflecting) return EBattleResult::Deflect;
     if (D.bFacing && D.bGuarding && Attack != EBattleAttack::Thrust) return EBattleResult::Block;

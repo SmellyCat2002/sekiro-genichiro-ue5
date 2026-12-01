@@ -2,190 +2,363 @@
 #include "BattleCharacter.h"
 #include "BattleCombatComponent.h"
 #include "BattleGameMode.h"
+#include "GenichiroMoves.h"
+#include "Components/CapsuleComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
-#include "NavigationSystem.h"
-#include "NavigationPath.h"
 #include "Engine/World.h"
+
+namespace
+{
+float RelativeYaw(const ABattleCharacter& From, const ABattleCharacter& To)
+{
+    const FVector Delta = To.GetActorLocation() - From.GetActorLocation();
+    return FMath::FindDeltaAngleDegrees(From.GetActorRotation().Yaw, Delta.Rotation().Yaw);
+}
+
+double Argument(const FGenichiroGoal& Goal, int32 Index, double Default = 0.)
+{
+    return Goal.Args.IsValidIndex(Index) ? Goal.Args[Index] : Default;
+}
+
+bool IsLocomotion(const FString& Type)
+{
+    return Type == TEXT("ApproachTarget") || Type == TEXT("LeaveTarget") ||
+        Type == TEXT("SidewayMove") || Type == TEXT("Turn") || Type == TEXT("Wait");
+}
+
+FName SlotName(bool bKengeki, int32 Slot)
+{
+    return FName(*FString::Printf(TEXT("%s%02d"), bKengeki ? TEXT("Kengeki") : TEXT("Act"), Slot));
+}
+
+int32 QueuedActionGate(const FString& Type)
+{
+    if (Type.StartsWith(TEXT("Combo"))) return 23;
+    if (Type == TEXT("SpinStep")) return 79;
+    if (Type == TEXT("AttackTunableSpin")) return 86;
+    if (Type == TEXT("ApproachTarget") || Type == TEXT("LeaveTarget") || Type == TEXT("SidewayMove")) return 78;
+    return INDEX_NONE;
+}
+}
 
 UGenichiroBrainComponent::UGenichiroBrainComponent()
 {
-    PrimaryComponentTick.bCanEverTick=true;
-    PrimaryComponentTick.TickGroup=TG_PrePhysics;
+    PrimaryComponentTick.bCanEverTick = true;
+    PrimaryComponentTick.TickGroup = TG_PrePhysics;
 }
 
 void UGenichiroBrainComponent::BeginPlay()
 {
     Super::BeginPlay();
-    Character=CastChecked<ABattleCharacter>(GetOwner());
-    ResetBrain();
+    Character = CastChecked<ABattleCharacter>(GetOwner());
+}
+
+void UGenichiroBrainComponent::DiscardPlan()
+{
+    Queue.Reset();
+    Running.Reset();
+    PlayingSerial = INDEX_NONE;
+    bReplan = false;
+    ActivePattern = NAME_None;
 }
 
 void UGenichiroBrainComponent::ResetBrain()
 {
-    if (!Character) Character=Cast<ABattleCharacter>(GetOwner());
-    Random.Initialize(Seed+(Character?Character->Phase*101:0));
-    Queue.Reset(); LastPatternTime.Reset(); ActivePattern=NAME_None;
-    ConsecutiveClashes=0;
-    ThinkAt=GetWorld()->GetTimeSeconds()+.65;
-    CounterUntil=0.; MedicineReactionAt=-1.; LastMedicineReaction=-100.;
-    bGuardNext=true; bDeflectNext=false;
+    DiscardPlan();
+    ScriptId = 0;
+    bReady = false;
+    LastAnimation = 0;
+    if (Character && Character->bBoss && Character->CharacterData) EnsureScript();
 }
 
+bool UGenichiroBrainComponent::EnsureScript()
+{
+    const int32 Required = Character->Phase < 2 ? 710000 : 711000;
+    if (Required != ScriptId)
+    {
+        DiscardPlan();
+        ScriptId = Required;
+        FString Error;
+        bReady = Script.Initialize(Required, Seed, Error);
+        if (!bReady)
+        {
+            UE_LOG(LogTemp, Error, TEXT("Genichiro %d could not initialize: %s"), Required, *Error);
+        }
+        else
+        {
+            GenichiroMoves::Prepare(*Character->CharacterData, Character->Phase);
+        }
+    }
+    return bReady;
+}
+
+bool UGenichiroBrainComponent::CanThink() const
+{
+    if (!bEnabled || !Character || !Character->bBoss || !Character->Opponent || !Character->CharacterData) return false;
+    const ABattleGameMode* GM = GetWorld()->GetAuthGameMode<ABattleGameMode>();
+    if (!GM || !GM->bRoundStarted || GM->bWon || GM->IsTransitioning()) return false;
+    const auto State = Character->Combat->State;
+    const auto EnemyState = Character->Opponent->Combat->State;
+    return State != EBattleState::Dead && State != EBattleState::DeathblowReady &&
+        State != EBattleState::Paired && State != EBattleState::Transition && State != EBattleState::Victory &&
+        EnemyState != EBattleState::Dead && EnemyState != EBattleState::Paired;
+}
+
+float UGenichiroBrainComponent::FreeDistance(const FVector& Direction, float DistanceCm) const
+{
+    FHitResult Hit;
+    FCollisionQueryParams Params(SCENE_QUERY_STAT(GenichiroSpace), false, Character);
+    Params.AddIgnoredActor(Character->Opponent);
+    const FVector Start = Character->GetActorLocation();
+    const float Radius = Character->GetCapsuleComponent()->GetScaledCapsuleRadius();
+    const bool bHit = GetWorld()->SweepSingleByChannel(Hit, Start, Start + Direction.GetSafeNormal2D() * DistanceCm,
+        FQuat::Identity, ECC_Visibility, FCollisionShape::MakeSphere(Radius), Params);
+    return bHit ? Hit.Distance : DistanceCm;
+}
+
+bool UGenichiroBrainComponent::IsSpaceClear(const FVector& Direction, float DistanceCm) const
+{
+    return Character && FreeDistance(Direction, DistanceCm) >= DistanceCm;
+}
+
+FGenichiroInput UGenichiroBrainComponent::Snapshot() const
+{
+    FGenichiroInput Input;
+    const auto* Enemy = Character->Opponent.Get();
+    const auto* SelfCombat = Character->Combat.Get();
+    const auto* EnemyCombat = Enemy->Combat.Get();
+    Input.Now = GetWorld()->GetTimeSeconds();
+    Input.Distance = Character->DistanceToOpponent() * .01f;
+    Input.SelfAngle = RelativeYaw(*Character, *Enemy);
+    Input.EnemyAngle = RelativeYaw(*Enemy, *Character);
+    Input.SelfRadius = .5f; // Ashina Castle NPCParam 71001000 and 71100000.
+    Input.EnemyRadius = Enemy->GetCapsuleComponent()->GetScaledCapsuleRadius() * .01f;
+    Input.SelfHpRate = SelfCombat->Health / FMath::Max(1.f, SelfCombat->MaxHealth);
+    Input.EnemyHpRate = EnemyCombat->Health / FMath::Max(1.f, EnemyCombat->MaxHealth);
+    Input.SelfSpRate = 1.f - FMath::Clamp(SelfCombat->Posture / FMath::Max(1.f, SelfCombat->MaxPosture), 0.f, 1.f);
+    Input.EnemySpRate = 1.f - FMath::Clamp(EnemyCombat->Posture / FMath::Max(1.f, EnemyCombat->MaxPosture), 0.f, 1.f);
+    Input.SelfSp = Input.SelfSpRate * (ScriptId == 710000 ? 660.f : 900.f);
+    Input.Ninsatsu = Character->Phase == 0 ? 2 : 1;
+    Input.bAttacking = SelfCombat->State == EBattleState::Attacking;
+    Input.bGuarding = SelfCombat->IsScriptGuarding();
+    SelfCombat->CollectScriptEffects(Input.SelfEffects);
+    EnemyCombat->CollectScriptEffects(Input.EnemyEffects);
+    const FVector TargetForward = (Enemy->GetActorLocation() - Character->GetActorLocation()).GetSafeNormal2D();
+    Input.SpaceDistance = [this, TargetForward](float Angle, float Metres)
+    {
+        return .01f * FreeDistance(TargetForward.RotateAngleAxis(Angle, FVector::UpVector), Metres * 100.f);
+    };
+    return Input;
+}
+
+void UGenichiroBrainComponent::Evaluate(const FGenichiroInput& Input, bool bInterrupt)
+{
+    TArray<FGenichiroGoal> Operations;
+    FString Error;
+    if (!Script.Run(Input, bInterrupt, Operations, Error))
+    {
+        UE_LOG(LogTemp, Error, TEXT("Genichiro %d script call failed: %s"), ScriptId, *Error);
+        bReady = false;
+        DiscardPlan();
+        return;
+    }
+    if (!bInterrupt && Script.SelectedSlot() > 0)
+        ActivePattern = SlotName(Script.SelectedKengeki(), Script.SelectedSlot());
+    // A kengeki ClearSubGoal replaces the AI queue. The HKS guard/bound reaction
+    // is already playing and accepts that queue through its own TAE cancel windows.
+    const bool bKeepClash = !bInterrupt && !Running.IsSet() && PlayingSerial != INDEX_NONE;
+    bool bCancelNativeMove = false;
+    for (FGenichiroGoal& Op : Operations)
+    {
+        if (Op.Type == TEXT("Clear"))
+        {
+            Queue.Reset();
+            Running.Reset();
+            if (!bKeepClash)
+            {
+                PlayingSerial = INDEX_NONE;
+                bCancelNativeMove = true;
+            }
+        }
+        else if (Op.Type == TEXT("Replan"))
+            bReplan = true;
+        else
+            Queue.Add(MoveTemp(Op));
+    }
+    // Stopping a montage can dispatch the falling edge of another observed effect.
+    // Publish this call's whole queue before that nested interrupt can replace it.
+    if (bCancelNativeMove) Character->Combat->CancelScriptMove();
+}
+
+void UGenichiroBrainComponent::OnScriptEvent(FName Kind, int32 EffectId, bool bFromOpponent)
+{
+    if (!CanThink() || !EnsureScript()) return;
+    const bool bActivated = Kind == TEXT("ActivateSpecialEffect");
+    const bool bDeactivated = Kind == TEXT("InactivateSpecialEffect");
+    if ((bActivated || bDeactivated) && !Script.Observes(!bFromOpponent, EffectId)) return;
+    FGenichiroInput Input = Snapshot();
+    Input.ActiveEffect = bActivated ? EffectId : 0;
+    Input.InactiveEffect = bDeactivated ? EffectId : 0;
+    Input.bParry = Kind == TEXT("ParryTiming");
+    Input.bShot = Kind == TEXT("ShootImpact");
+    Input.bShoot = Kind == TEXT("Shoot");
+    Input.bUseItem = Kind == TEXT("UseItem");
+    Evaluate(Input, true);
+    if (bReady) PumpGoals(0.f);
+}
+
+void UGenichiroBrainComponent::OnScriptClash()
+{
+    if (!CanThink() || !EnsureScript()) return;
+    // The native clash reaction has already replaced the previous montage.
+    DiscardPlan();
+    const int32 Action = GenichiroMoves::AnimationId(Character->Combat->ActiveMoveId);
+    if (Action >= 8400 && Action < 8800)
+    {
+        PlayingSerial = Character->Combat->AttackSerial;
+        LastMoveTime = Character->Combat->MoveTime;
+    }
+    Evaluate(Snapshot(), false);
+    if (bReady) PumpGoals(0.f);
+}
+
+void UGenichiroBrainComponent::OnPlayerHealing() { OnScriptEvent(TEXT("UseItem")); }
+void UGenichiroBrainComponent::OnClash(EBattleResult Result, bool bBossWasDefender)
+{
+    if (Result == EBattleResult::Block || Result == EBattleResult::Deflect) OnScriptClash();
+}
 bool UGenichiroBrainComponent::WantsToGuard() const
 {
-    return bEnabled && Character && Character->bBoss && Character->Opponent && Character->IsFacing(Character->Opponent) && bGuardNext;
+    return bEnabled && Character && Character->Combat->IsScriptGuarding();
 }
-bool UGenichiroBrainComponent::WantsToDeflect() const { return WantsToGuard() && bDeflectNext; }
-
-bool UGenichiroBrainComponent::IsSpaceClear(const FVector& Direction,float Distance) const
+bool UGenichiroBrainComponent::WantsToDeflect() const
 {
-    if (!Character) return false;
-    FHitResult Hit;
-    FCollisionQueryParams Params(SCENE_QUERY_STAT(BattleAISpace),false,Character);
-    if (Character->Opponent) Params.AddIgnoredActor(Character->Opponent);
-    const FVector From=Character->GetActorLocation();
-    return !GetWorld()->SweepSingleByChannel(Hit,From,From+Direction.GetSafeNormal2D()*Distance,FQuat::Identity,ECC_Visibility,FCollisionShape::MakeSphere(34.f),Params);
+    return bEnabled && Character && Character->Combat->IsScriptDeflecting();
 }
 
 TArray<FBattlePattern> UGenichiroBrainComponent::GetEligiblePatterns() const
 {
     TArray<FBattlePattern> Out;
-    if (!Character || !Character->CharacterData || !Character->Opponent) return Out;
-    const float Distance=Character->DistanceToOpponent();
-    const double Now=GetWorld()->GetTimeSeconds();
-    for (const FBattlePattern& P:Character->CharacterData->Patterns)
+    if (!bReady) return Out;
+    const auto& Weights = Script.Weights();
+    for (int32 Slot = 1; Slot < Weights.Num(); ++Slot)
     {
-        if (Character->Phase<P.MinPhase || Character->Phase>P.MaxPhase || Distance<P.MinDistance || Distance>P.MaxDistance || P.Moves.IsEmpty()) continue;
-        bool bValid=true;
-        for (FName Id:P.Moves) if (!Character->CharacterData->Moves.Contains(Id)) { bValid=false; break; }
-        if (!bValid) continue;
-        FBattlePattern Copy=P;
-        if (const double* Last=LastPatternTime.Find(P.Id)) if (Now-*Last<P.Cooldown) Copy.Weight=FMath::Min(Copy.Weight,1.f);
-        if (P.Id==FName("RetreatBow") && !IsSpaceClear(-Character->GetActorForwardVector(),300.f)) continue;
-        if (P.Id==FName("LongCombo") && Character->Combat->Posture>Character->Combat->MaxPosture*.8f) Copy.Weight*=.45f;
-        if (Copy.Weight>0.f) Out.Add(Copy);
+        if (Weights[Slot] <= 0) continue;
+        FBattlePattern& Candidate = Out.AddDefaulted_GetRef();
+        Candidate.Id = SlotName(Script.SelectedKengeki(), Slot);
+        Candidate.Weight = static_cast<float>(Weights[Slot]);
     }
     return Out;
 }
 
-void UGenichiroBrainComponent::BeginPattern(const FBattlePattern& Pattern)
+void UGenichiroBrainComponent::CompleteGoal(bool bSucceeded)
 {
-    ActivePattern=Pattern.Id;
-    Queue=Pattern.Moves;
-    LastPatternTime.Add(Pattern.Id,GetWorld()->GetTimeSeconds());
-    bGuardNext=true;
-    bDeflectNext=false;
-    ExecuteNext();
+    if (bSucceeded && Running.IsSet())
+        Script.GoalSucceeded(Running.GetValue(), GetWorld()->GetTimeSeconds());
+    Running.Reset();
+    PlayingSerial = INDEX_NONE;
 }
 
-bool UGenichiroBrainComponent::ExecuteNext()
+void UGenichiroBrainComponent::OnScriptMoveFinished(int32 AttackSerial)
 {
-    if (!Character || Queue.IsEmpty() || !Character->Combat->CanAct()) return false;
-    const FName Id=Queue[0];
-    if (!Character->Combat->StartMove(Id)) return false;
-    Queue.RemoveAt(0);
-    return true;
+    if (PlayingSerial == AttackSerial) CompleteGoal(true);
 }
 
-void UGenichiroBrainComponent::ChoosePattern()
+bool UGenichiroBrainComponent::UpdateLocomotion(const FGenichiroGoal& Goal, float DeltaTime)
 {
-    const TArray<FBattlePattern> Patterns=GetEligiblePatterns();
-    float Total=0.f;
-    for (const FBattlePattern& P:Patterns) Total+=P.Weight;
-    if (Total<=0.f) { ThinkAt=GetWorld()->GetTimeSeconds()+.2; return; }
-    float Roll=Random.FRandRange(0.f,Total);
-    for (const FBattlePattern& P:Patterns)
+    const bool bTimedOut = GetWorld()->GetTimeSeconds() >= GoalEnds;
+    if (Goal.Type == TEXT("Wait")) return bTimedOut;
+    Character->FaceOpponent(DeltaTime);
+    if (Goal.Type == TEXT("Turn"))
+        return bTimedOut || FMath::Abs(RelativeYaw(*Character, *Character->Opponent)) <= Argument(Goal, 2, 45);
+    const bool bApproach = Goal.Type == TEXT("ApproachTarget");
+    const bool bLeave = Goal.Type == TEXT("LeaveTarget");
+    const double Arg2 = Argument(Goal, 2);
+    const float Distance = Character->DistanceToOpponent();
+    if (bTimedOut || (bApproach && Distance <= Arg2 * 100.) || (bLeave && Distance >= Arg2 * 100.))
+        return true;
+    const FVector Toward = (Character->Opponent->GetActorLocation() - Character->GetActorLocation()).GetSafeNormal2D();
+    FVector Direction = bLeave ? -Toward : Toward;
+    if (Goal.Type == TEXT("SidewayMove"))
+        Direction = FVector::CrossProduct(FVector::UpVector, Toward) * (Arg2 == 1. ? 1.f : -1.f);
+    const bool bRun = (bApproach || bLeave) && Argument(Goal, 4, 1.) == 0.;
+    auto* Movement = Character->GetCharacterMovement();
+    Movement->MaxWalkSpeed = bRun ? Character->CharacterData->SprintSpeed : Character->CharacterData->WalkSpeed;
+    if (DeltaTime > 0.f && IsSpaceClear(Direction, Movement->MaxWalkSpeed * DeltaTime))
+        Character->AddMovementInput(Direction);
+    return false;
+}
+
+void UGenichiroBrainComponent::PumpGoals(float DeltaTime)
+{
+    if (bPumping) return;
+    TGuardValue<bool> PumpGuard(bPumping, true);
+    auto* Combat = Character->Combat.Get();
+    if (PlayingSerial != INDEX_NONE)
     {
-        Roll-=P.Weight;
-        if (Roll<=0.f) { BeginPattern(P); return; }
-    }
-    BeginPattern(Patterns.Last());
-}
-
-void UGenichiroBrainComponent::OnPlayerHealing()
-{
-    if (!bEnabled || !Character || !Character->bBoss) return;
-    const double Now=GetWorld()->GetTimeSeconds();
-    if (Now-LastMedicineReaction<5. || Character->DistanceToOpponent()>850.f || !Character->IsFacing(Character->Opponent,95.f)) return;
-    if (Character->Combat->State!=EBattleState::Free) return;
-    MedicineReactionAt=Now+.32;
-    LastMedicineReaction=Now;
-}
-
-void UGenichiroBrainComponent::OnClash(EBattleResult Result,bool bBossWasDefender)
-{
-    if (!bEnabled || !Character) return;
-    const double Now=GetWorld()->GetTimeSeconds();
-    if (bBossWasDefender)
-    {
-        if (Result==EBattleResult::Block)
+        if (Combat->AttackSerial == PlayingSerial && !Combat->ActiveMoveId.IsNone())
         {
-            ++ConsecutiveClashes;
-            bDeflectNext=ConsecutiveClashes>=2 || Random.FRand()<.35f;
-            bGuardNext=true;
-            ThinkAt=Now+.18;
+            const int32 Gate = Queue.IsEmpty() ? INDEX_NONE : QueuedActionGate(Queue[0].Type);
+            const int32 Action = Running.IsSet() ? LastAnimation : GenichiroMoves::AnimationId(Combat->ActiveMoveId);
+            const bool bCanChain = Gate != INDEX_NONE && GenichiroMoves::CanChain(
+                Character->Phase, Action, Gate, LastMoveTime, Combat->MoveTime);
+            LastMoveTime = Combat->MoveTime;
+            if (!bCanChain) return;
+            CompleteGoal(true);
+            Combat->CancelScriptMove();
         }
-        else if (Result==EBattleResult::Deflect)
+        else
         {
-            Queue.Reset(); Queue.Add("Counter");
-            CounterUntil=Now+.8;
-            ThinkAt=Now+.17;
-            bDeflectNext=false;
-            ConsecutiveClashes=0;
-        }
-        else if (Result==EBattleResult::Hit)
-        {
-            Queue.Reset(); ActivePattern=NAME_None;
-            ThinkAt=Now+.5;
-            bGuardNext=true; bDeflectNext=Random.FRand()<.6f;
+            CompleteGoal(false); // A different move or stagger replaced it.
+            Queue.Reset();
         }
     }
-    else if (Result==EBattleResult::Deflect)
+    while (Running.IsSet() || !Queue.IsEmpty())
     {
-        ++ConsecutiveClashes;
-        if (ConsecutiveClashes>=3 && ActivePattern!=FName("LongCombo"))
-        { Queue.Reset(); ThinkAt=Now+.65; ConsecutiveClashes=0; }
+        if (!Running.IsSet())
+        {
+            if (Combat->State != EBattleState::Free) return;
+            Running.Emplace(MoveTemp(Queue[0]));
+            Queue.RemoveAt(0);
+            GoalEnds = GetWorld()->GetTimeSeconds() + Argument(Running.GetValue(), 0);
+            if (!IsLocomotion(Running->Type))
+            {
+                const int32 Action = static_cast<int32>(Argument(Running.GetValue(), 1));
+                const FName Id = GenichiroMoves::Resolve(*Character->CharacterData, Character->Phase, Action);
+                const FString Type = Running->Type;
+                if (Id.IsNone() || !Combat->StartMove(Id))
+                {
+                    UE_LOG(LogTemp, Warning, TEXT("Genichiro %d could not start %s, action %d"), ScriptId, *Type, Action);
+                    CompleteGoal(false);
+                    Queue.Reset();
+                    return;
+                }
+                // A frame-zero effect may already have cleared this subgoal.
+                if (!Running.IsSet() || Combat->ActiveMoveId != Id) return;
+                PlayingSerial = Combat->AttackSerial;
+                LastAnimation = Action;
+                LastMoveTime = 0.f;
+                Script.AnimationStarted(Action, GetWorld()->GetTimeSeconds());
+                Script.GoalStarted(Running.GetValue(), GetWorld()->GetTimeSeconds());
+                return;
+            }
+            Script.GoalStarted(Running.GetValue(), GetWorld()->GetTimeSeconds());
+        }
+        if (Combat->State != EBattleState::Free || !UpdateLocomotion(Running.GetValue(), DeltaTime)) return;
+        CompleteGoal(true);
     }
-    else if (Result==EBattleResult::Mikiri) { Queue.Reset(); ThinkAt=Now+1.3; }
 }
 
-void UGenichiroBrainComponent::TickComponent(float DeltaTime,ELevelTick TickType,FActorComponentTickFunction* ThisTickFunction)
+void UGenichiroBrainComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction* Tick)
 {
-    Super::TickComponent(DeltaTime,TickType,ThisTickFunction);
-    if (!bEnabled || !Character || !Character->bBoss || !Character->Opponent || !Character->CharacterData) return;
-    ABattleGameMode* GM=GetWorld()->GetAuthGameMode<ABattleGameMode>();
-    if (!GM || !GM->bRoundStarted || GM->bWon || GM->IsTransitioning()) return;
-    if (Character->Opponent->Combat->State==EBattleState::Dead || Character->Opponent->Combat->State==EBattleState::Paired) return;
-    UBattleCombatComponent* Combat=Character->Combat;
-    if (!Combat->CanAct() || Character->HitPauseRemaining>0.f) return;
-    const double Now=GetWorld()->GetTimeSeconds();
-    if (MedicineReactionAt>0. && Now>=MedicineReactionAt)
+    Super::TickComponent(DeltaTime, TickType, Tick);
+    if (!CanThink() || Character->HitPauseRemaining > 0.f || !EnsureScript()) return;
+    if (bReplan)
     {
-        MedicineReactionAt=-1.; Queue.Reset(); Queue.Add("MedicinePunish");
-        if (ExecuteNext()) { ActivePattern="MedicinePunish"; return; }
+        DiscardPlan();
+        Evaluate(Snapshot(), false);
     }
-    if (!Queue.IsEmpty() && Now>=ThinkAt)
-    {
-        if (ExecuteNext()) return;
-        Queue.Reset();
-    }
-    if (Combat->State==EBattleState::Attacking) return;
-    const float Distance=Character->DistanceToOpponent();
-    const FVector ToTarget=(Character->Opponent->GetActorLocation()-Character->GetActorLocation()).GetSafeNormal2D();
-    Character->FaceOpponent(DeltaTime,8.f);
-    Character->GetCharacterMovement()->MaxWalkSpeed=Character->CharacterData->WalkSpeed;
-    if (Distance>300.f)
-    {
-        FVector Direction=ToTarget;
-        if (!IsSpaceClear(Direction,120.f))
-        {
-            if (UNavigationPath* Path=UNavigationSystemV1::FindPathToLocationSynchronously(this,Character->GetActorLocation(),Character->Opponent->GetActorLocation()))
-                if (Path->PathPoints.Num()>1) Direction=(Path->PathPoints[1]-Character->GetActorLocation()).GetSafeNormal2D();
-        }
-        if (IsSpaceClear(Direction,65.f)) Character->AddMovementInput(Direction);
-    }
-    else if (Distance<115.f && Combat->Posture>Combat->MaxPosture*.7f && IsSpaceClear(-ToTarget,100.f)) Character->AddMovementInput(-ToTarget,.5f);
-    if (Now<ThinkAt || !Character->IsFacing(Character->Opponent,35.f)) return;
-    ThinkAt=Now+Random.FRandRange(.28f,.6f);
-    ChoosePattern();
+    else if (!Running.IsSet() && Queue.IsEmpty() && Character->Combat->State == EBattleState::Free)
+        Evaluate(Snapshot(), false);
+    if (bReady) PumpGoals(DeltaTime);
 }

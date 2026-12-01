@@ -3,6 +3,7 @@
 #include "BattleCharacter.h"
 #include "BattleCombatComponent.h"
 #include "GenichiroBrainComponent.h"
+#include "GenichiroMoves.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/PlayerInput.h"
 #include "Components/SkeletalMeshComponent.h"
@@ -147,7 +148,8 @@ void ABattleVerifier::Contracts(float DeltaSeconds)
         if (Age<5.f) return;
         Check(GM->Phase==Stage-8,FString::Printf(TEXT("phase advances to %d"),Stage-8));
         Check(Wolf->Combat->Health==42 && Wolf->Combat->Gourds==3 && Wolf->Combat->Revives==0,TEXT("phase preserves player resources"));
-        if (Stage==10) Check(Boss->CharacterData==GM->TomoeData,TEXT("Tomoe model and data switched"));
+        if (Stage==10) Check(GM->TomoeData && Boss->CharacterData && Boss->CharacterData->Mesh == GM->TomoeData->Mesh &&
+            Boss->CharacterData->AnimationClass == GM->TomoeData->AnimationClass, TEXT("Tomoe model and animation class switched"));
         Boss->Brain->bEnabled=false;
         Boss->Combat->AddPosture(Boss->Combat->MaxPosture,true);
         Check(GM->TryDeathblow(),TEXT("next coordinated deathblow")); NextStage(); break;
@@ -165,49 +167,89 @@ void ABattleVerifier::Key(FKey K,bool Down)
 }
 void ABattleVerifier::AIScenarios()
 {
-    auto Enable=[this]() { Boss->Brain->bEnabled=true; Boss->Brain->ResetBrain(); };
+    auto Enable = [this]() { Boss->Brain->bEnabled = true; Boss->Brain->ResetBrain(); };
     switch (Stage)
     {
     case 0:
         if (!GM->bRoundStarted) return;
         Fixture(150); Enable(); NextStage(); break;
     case 1:
-        if (Age<.8f) return;
-        Check(!Boss->Combat->ActiveMoveId.IsNone(),TEXT("near range selects and starts an attack"));
-        Check(Boss->Brain->GetEligiblePatterns().ContainsByPredicate([this](const FBattlePattern& P){ return P.Id==Boss->Brain->ActivePattern && P.Weight<=1.f; }),TEXT("recent pattern receives cooldown weight"));
-        Fixture(900); Enable();
-        Check(Boss->Brain->GetEligiblePatterns().ContainsByPredicate([](const FBattlePattern& P){return P.Id==FName("Bow");}),TEXT("far range admits bow"));
-        Check(!Boss->Brain->GetEligiblePatterns().ContainsByPredicate([](const FBattlePattern& P){return P.Id==FName("FourCuts");}),TEXT("far range rejects close combo"));
-        NextStage(); break;
+        // The castle NPC has 200050. Its opening Act15 outranks the ordinary distance bands.
+        if (!Boss->Brain->LastStartedAnimation() && Age < 2.f) return;
+        Check(Boss->Brain->ActivePattern == FName("Act15"), TEXT("castle opener selects source Act15"));
+        Check(Boss->Brain->LastStartedAnimation() == 3014, TEXT("Act15 starts source montage 3014"));
+        Check(Boss->Brain->GetEligiblePatterns().ContainsByPredicate([](const FBattlePattern& P) {
+            return P.Id == FName("Act15") && P.Weight == 600.f;
+        }), TEXT("runtime publishes the original opening weight"));
+        Fixture(1200); Enable(); NextStage(); break;
     case 2:
-        if (Age<.4f) return;
-        Check(Wolf->DistanceToOpponent()<850.f,TEXT("AI actively approaches from long range"));
-        Fixture(140); Boss->SetActorRotation(FRotator::ZeroRotator); Enable(); NextStage(); break;
+        if (Age < .6f) return;
+        Check(Wolf->DistanceToOpponent() < 1200.f, TEXT("scripted approach closes distance"));
+        Fixture(150); Enable();
+        Wolf->Combat->Health = Wolf->Combat->MaxHealth * .5f;
+        Check(Wolf->Combat->TryHeal(), TEXT("player use-item event is delivered"));
+        Check(Boss->Brain->LastStartedAnimation() == 3023, TEXT("armored use-item reaction starts source montage 3023"));
+        NextStage(); break;
     case 3:
-        if (Age<.5f) return;
-        Check(Boss->IsFacing(Wolf,35.f),TEXT("AI turns toward player behind it"));
-        Fixture(160); Wolf->SetActorLocation(FVector(1220,1040,94)); Boss->SetActorLocation(FVector(1220,1200,94));
-        Boss->SetActorRotation(FRotator(0,-90,0)); Enable();
-        Check(!Boss->Brain->IsSpaceClear(FVector(0,1,0),300),TEXT("arena boundary blocks retreat"));
-        Check(!Boss->Brain->GetEligiblePatterns().ContainsByPredicate([](const FBattlePattern& P){return P.Id==FName("RetreatBow");}),TEXT("AI excludes retreat bow at wall"));
+        Fixture(140); Enable();
+        Boss->Brain->OnScriptEvent(TEXT("ParryTiming"));
+        Check(Boss->Brain->LastStartedAnimation() == 3100, TEXT("front parry event starts ordinary guard"));
+        Check(Boss->Combat->IsScriptGuarding(), TEXT("guard window comes from the reaction animation"));
+        Fixture(160); Enable();
+        Wolf->SetActorLocation(FVector(1220,1040,94));
+        Boss->SetActorLocation(FVector(1220,1200,94));
+        Check(!Boss->Brain->IsSpaceClear(FVector(0,1,0),300), TEXT("arena boundary blocks retreat query"));
+        Fixture(800);
+        Check(Boss->Combat->StartMove(GenichiroMoves::Resolve(*Boss->CharacterData, Boss->Phase, 3101), true),
+            TEXT("source parry montage is playable"));
+        Check(Boss->Combat->IsScriptGuarding() && Boss->Combat->IsScriptDeflecting(),
+            TEXT("3101 opens shield-block and 200220 at frame zero"));
         NextStage(); break;
     case 4:
-        if (Age<3.f) return;
-        Check(FMath::Abs(Boss->GetActorLocation().X)<1280 && FMath::Abs(Boss->GetActorLocation().Y)<1280,TEXT("root motion respects arena boundary"));
-        Fixture(600); Enable(); Wolf->Combat->Health=100;
-        Check(Wolf->Combat->TryHeal(),TEXT("observed player healing starts")); NextStage(); break;
-    case 5:
-        if (Age<.4f) return;
-        Check(Boss->Combat->ActiveMoveId==FName("MedicinePunish"),TEXT("idle boss reacts to visible gourd use after delay"));
-        Fixture(140); Enable();
-        Boss->Combat->ReceiveAttack(Wolf,EBattleAttack::Slash,10,10,Boss->GetActorLocation());
-        Boss->Combat->ReceiveAttack(Wolf,EBattleAttack::Slash,10,10,Boss->GetActorLocation());
-        Boss->Combat->ReceiveAttack(Wolf,EBattleAttack::Slash,10,10,Boss->GetActorLocation());
+        if (Age < .8f) return;
+        Check(!Boss->Combat->IsScriptGuarding() && !Boss->Combat->IsScriptDeflecting(),
+            TEXT("3101 defense window has closed past source frame 20"));
+        Check(Wolf->Combat->StartMove(TEXT("Thrust"), true), TEXT("start wolf thrust for effect timeline"));
         NextStage(); break;
+    case 5:
+    {
+        if (Wolf->Combat->MoveTime < 18.f / 30.f && Age < 2.f) return;
+        TSet<int32> Effects;
+        Wolf->Combat->CollectScriptEffects(Effects);
+        Check(Effects.Contains(109970), TEXT("wolf thrust advertises 109970 during its source window"));
+        Wolf->Combat->StopMove();
+        Effects.Reset();
+        Wolf->Combat->CollectScriptEffects(Effects);
+        Check(!Effects.Contains(109970), TEXT("interrupting the thrust retires its tag"));
+        Fixture(140); Enable();
+        const FName Bound = GenichiroMoves::Resolve(*Boss->CharacterData, Boss->Phase, 8600);
+        Check(Boss->Combat->StartMove(Bound, true), TEXT("start native bound reaction 8600"));
+        Boss->Brain->OnScriptClash();
+        Check(Boss->Brain->ActivePattern == FName("Kengeki01") && Boss->Combat->ActiveMoveId == Bound,
+            TEXT("native bound survives Kengeki01 ClearSubGoal at frame zero"));
+        NextStage(); break;
+    }
     case 6:
-        if (Age<.25f) return;
-        Check(Boss->Combat->ActiveMoveId==FName("Counter"),TEXT("boss deflection queues an immediate counter"));
+    {
+        constexpr float ComboOpen = 18.f / 30.f; // c7100 8600 JumpTable 23.
+        if (Boss->Brain->LastStartedAnimation() != 3050 && Age < ComboOpen + 3.f / FPS) return;
+        Check(Boss->Brain->LastStartedAnimation() == 3050 && Age >= ComboOpen - .001f && Age <= ComboOpen + 2.1f / FPS,
+            TEXT("Kengeki01 starts 3050 at the bound combo window, before the reaction montage ends"));
+        Fixture(140); Enable(); NextStage(); break;
+    }
+    case 7:
+        if (!Boss->Brain->LastStartedAnimation() && Age < 2.f) return;
+        Check(Boss->Brain->LastStartedAnimation() == 3014, TEXT("castle opener ran before posture break"));
+        Boss->Combat->AddPosture(Boss->Combat->MaxPosture, true);
+        Check(Boss->Combat->State == EBattleState::DeathblowReady, TEXT("posture break opens a deathblow opportunity"));
+        NextStage(); break;
+    case 8:
+    {
+        if (Boss->Brain->ActivePattern.IsNone() && Age < Boss->Combat->DeathblowSeconds + 2.f) return;
+        Check(!Boss->Brain->ActivePattern.IsNone() && Boss->Brain->ActivePattern != FName("Act15"),
+            TEXT("after an unclaimed deathblow the close-range planner remembers the castle opener"));
         Finish(); break;
+    }
     }
 }
 void ABattleVerifier::Tap(FKey K) { Key(K,true); Releases.Add(K,TotalAge+.045f); }

@@ -62,6 +62,10 @@ public:
     int32 GetCompletedAttackCount() const { return CompletedAttacks; }
     double GetLastImpactTime() const { return LastImpactTime; }
     bool IsForwardDodge() const { return bForwardDodge; }
+    void CollectScriptEffects(TSet<int32>& Out) const;
+    bool IsScriptGuarding() const;
+    bool IsScriptDeflecting() const;
+    bool CancelScriptMove();
 
 private:
     UPROPERTY(Transient) TObjectPtr<ABattleCharacter> Character;
@@ -85,10 +89,22 @@ private:
     bool bEffectApplied = false;
     bool bJumpApplied = false;
     bool bForwardDodge = false;
+    int64 ScriptTimelineKey = -1;
+    int64 AdditiveTimelineKey = -1;
+    float AdditiveTime = 0.f;
+    TSet<int32> ScriptWindowEffects;
+    bool bScriptGuardWindow = false;
     FVector DodgeDirection = FVector::ForwardVector;
     void UpdateMove(float DeltaTime);
     void TraceWindow(int32 WindowIndex, float From, float To, const FBattleMove& Move);
-    void FireProjectile(const FBattleMove& Move);
+    void FireProjectile(const FBattleMove& Move, int32 ProjectileIndex);
+    void PlayPerilCue();
     void FinishMove();
     void UpdatePosture(float DeltaTime);
+    void StartScriptTimeline(const FBattleMove& Move);
+    void AdvanceScriptTimeline(float From, float To);
+    void StopScriptTimeline();
+    void SampleScriptEffects(float Time, float OverlayTime);
+    void SendScriptEvent(FName Kind, int32 EffectId = 0);
+    void ResolveScriptClash(UBattleCombatComponent& Defender, EBattleResult Result, int64 AttackKey, float HitTime);
 };

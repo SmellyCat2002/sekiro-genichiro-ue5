@@ -7,17 +7,23 @@ bool FBattleDefenseTest::RunTest(const FString&)
 {
     FBattleDefense D; D.bGuarding=true;
     TestEqual(TEXT("Facing sword is blocked"),BattleRules::Resolve(EBattleAttack::Slash,D),EBattleResult::Block);
+    TestEqual(TEXT("Held guard cannot stop the Tomoe neck grab"),BattleRules::Resolve(EBattleAttack::Grab,D),EBattleResult::Hit);
+    TestEqual(TEXT("Armored neck grab permits held guard"),BattleRules::Resolve(EBattleAttack::GuardableGrab,D),EBattleResult::Block);
     TestEqual(TEXT("Thrust pierces held guard"),BattleRules::Resolve(EBattleAttack::Thrust,D),EBattleResult::Hit);
     D.bDeflecting=true;
     TestEqual(TEXT("Timed thrust deflect"),BattleRules::Resolve(EBattleAttack::Thrust,D),EBattleResult::Deflect);
+    TestEqual(TEXT("Timed deflect cannot parry the Tomoe neck grab"),BattleRules::Resolve(EBattleAttack::Grab,D),EBattleResult::Hit);
+    TestEqual(TEXT("Armored neck grab permits timed deflect"),BattleRules::Resolve(EBattleAttack::GuardableGrab,D),EBattleResult::Deflect);
     TestEqual(TEXT("Sweep ignores guard and deflect"),BattleRules::Resolve(EBattleAttack::Sweep,D),EBattleResult::Hit);
     D.bFacing=false;
     TestEqual(TEXT("Back attack defeats guard"),BattleRules::Resolve(EBattleAttack::Slash,D),EBattleResult::Hit);
     D.bFacing=true; D.bMikiri=true; D.bInvulnerable=true;
+    TestEqual(TEXT("Invulnerable dodge evades the grab"),BattleRules::Resolve(EBattleAttack::Grab,D),EBattleResult::Miss);
     TestEqual(TEXT("Forward dodge catches thrust during invulnerability"),BattleRules::Resolve(EBattleAttack::Thrust,D),EBattleResult::Mikiri);
     D.bMikiri=false;
     TestEqual(TEXT("Ordinary dodge avoids slash"),BattleRules::Resolve(EBattleAttack::Slash,D),EBattleResult::Miss);
     D.bInvulnerable=false; D.bAirborne=true;
+    TestEqual(TEXT("A grab that still makes contact can hit in air"),BattleRules::Resolve(EBattleAttack::Grab,D),EBattleResult::Hit);
     TestEqual(TEXT("Jump avoids sweep"),BattleRules::Resolve(EBattleAttack::Sweep,D),EBattleResult::JumpAvoid);
     TestEqual(TEXT("Air catches lightning"),BattleRules::Resolve(EBattleAttack::Lightning,D),EBattleResult::LightningCatch);
     D.bAirborne=false;

@@ -75,7 +75,7 @@ bool ABattleGameMode::TryDeathblow()
     bDeathblowPair=true; bMikiriPair=false; bModelSwitched=false;
     PairPhase=Phase;
     PairRemaining=2.3f;
-    Boss->Brain->ResetBrain();
+    Boss->Brain->DiscardPlan();
     Wolf->Combat->StartMove("Execute",true);
     Boss->Combat->StartMove("ExecutionVictim",true);
     Wolf->Combat->SetState(EBattleState::Paired);
@@ -111,7 +111,7 @@ void ABattleGameMode::FinishPair()
     Wolf->Combat->StopMove(.15f); Boss->Combat->StopMove(.15f);
     Wolf->Combat->SetState(EBattleState::Free); Boss->Combat->SetState(EBattleState::Free);
     if (bDeathblowPair) AdvancePhase();
-    else if (bMikiriPair) { Boss->Combat->AddPosture(44.f,true); Boss->Brain->ResetBrain(); }
+    else if (bMikiriPair) { Boss->Combat->AddPosture(44.f,true); Boss->Brain->DiscardPlan(); }
     bDeathblowPair=bMikiriPair=false;
 }
 
@@ -133,7 +133,7 @@ void ABattleGameMode::AdvancePhase()
     }
     if (Phase==2 && TomoeData) Boss->ApplyCharacterData(TomoeData);
     else Boss->Combat->Initialize(Boss->CharacterData);
-    Boss->Brain->ResetBrain();
+    Boss->Brain->DiscardPlan();
     IntroRemaining=Phase==2?2.4f:1.2f;
     bRoundStarted=false;
     Wolf->Combat->SetState(EBattleState::Transition);
@@ -162,7 +162,7 @@ void ABattleGameMode::SetAnnouncement(const FText& Text,float Seconds)
 void ABattleGameMode::EndForPlayerDeath()
 {
     ClearProjectiles();
-    if (Boss) { Boss->Combat->StopMove(.15f); Boss->Combat->SetState(EBattleState::Free); Boss->Brain->ResetBrain(); }
+    if (Boss) { Boss->Combat->StopMove(.15f); Boss->Combat->SetState(EBattleState::Free); Boss->Brain->DiscardPlan(); }
     SetAnnouncement(FText::FromString(TEXT("死")),3.f);
     if (Wolf)
         if (ABattlePlayerController* PC=Cast<ABattlePlayerController>(Wolf->GetController())) PC->ShowDeathMenu();
@@ -186,7 +186,7 @@ void ABattleGameMode::Tick(float DeltaSeconds)
             Wolf->Combat->StopMove(.15f); Boss->Combat->StopMove(.15f);
             Wolf->Combat->SetState(EBattleState::Free); Boss->Combat->SetState(EBattleState::Free);
             bRoundStarted=true;
-            Boss->Brain->ResetBrain();
+            Boss->Brain->DiscardPlan();
         }
     }
 }
@@ -241,7 +241,7 @@ void ABattlePlayerController::ReviveWolf()
     if (Wolf && Wolf->Combat->TryRevive())
     {
         ResumeBattle();
-        if (Wolf->Opponent) Wolf->Opponent->Brain->ResetBrain();
+        if (Wolf->Opponent) Wolf->Opponent->Brain->DiscardPlan();
         UE_LOG(LogTemp,Display,TEXT("BATTLE_REVIVE Health=%.2f Remaining=%d"),Wolf->Combat->Health,Wolf->Combat->Revives);
     }
 }

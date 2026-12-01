@@ -63,8 +63,8 @@ bool UBattleCombatComponent::CanMove() const
 
 bool UBattleCombatComponent::IsGuarding() const
 {
+    if (Character && Character->bBoss) return IsScriptGuarding();
     if (State != EBattleState::Free && !CanAct()) return false;
-    if (Character && Character->bBoss) return Character->Brain->WantsToGuard();
     // A tap commits to the short deflect animation even if the key is released
     // before impact; held guard continues after that window.
     const double GuardAge=GetWorld()->GetTimeSeconds()-GuardStarted;
@@ -74,7 +74,7 @@ bool UBattleCombatComponent::IsGuarding() const
 bool UBattleCombatComponent::IsDeflecting() const
 {
     if (!IsGuarding()) return false;
-    if (Character && Character->bBoss) return Character->Brain->WantsToDeflect();
+    if (Character && Character->bBoss) return IsScriptDeflecting();
     const double Age = GetWorld()->GetTimeSeconds() - GuardStarted;
     return Age >= 0. && Age <= GuardWindow;
 }
@@ -125,10 +125,15 @@ bool UBattleCombatComponent::StartMove(FName MoveId, bool bForce)
     if (!M || !M->Montage) return false;
     UAnimInstance* Anim = Character->GetMesh()->GetAnimInstance();
     if (!Anim) return false;
+    const int32 PreviousSerial = AttackSerial;
     StopMove(.07f);
+    // Falling edges from the old montage can start a new one, including the same ID.
+    if (AttackSerial != PreviousSerial) return false;
+    M = Data->Moves.Find(MoveId);
+    if (!M || !M->Montage) return false;
     ActiveMoveId = MoveId;
     MoveTime = PreviousMoveTime = 0.f;
-    ++AttackSerial;
+    const int32 StartedSerial = ++AttackSerial;
     State = M->State;
     StateEnds = -1.;
     bEffectApplied = bJumpApplied = false;
@@ -139,16 +144,22 @@ bool UBattleCombatComponent::StartMove(FName MoveId, bool bForce)
     {
         ActiveMoveId = NAME_None; State = EBattleState::Free; return false;
     }
+    StartScriptTimeline(*M);
+    if (AttackSerial != StartedSerial || ActiveMoveId != MoveId) return true;
+    M = GetActiveMove();
+    if (!M) return true;
     if (M->State != EBattleState::Dodging) Character->GetCharacterMovement()->StopMovementImmediately();
-    if (M->Attack == EBattleAttack::Thrust || M->Attack == EBattleAttack::Sweep || M->Attack == EBattleAttack::Lightning)
-    {
-        if (Character->bBoss && M->State == EBattleState::Attacking)
-        {
-            if (ABattleGameMode* GM = GetWorld()->GetAuthGameMode<ABattleGameMode>()) GM->SetAnnouncement(FText::FromString(TEXT("危")), .8f);
-            if (Data->PerilousSound) UGameplayStatics::PlaySoundAtLocation(this, Data->PerilousSound, Character->GetActorLocation(), .45f);
-        }
-    }
+    const bool bLegacyPeril = M->PerilAt == -1.f && (M->Attack == EBattleAttack::Thrust || M->Attack == EBattleAttack::Sweep
+        || M->Attack == EBattleAttack::Lightning || M->Attack == EBattleAttack::Grab || M->Attack == EBattleAttack::GuardableGrab);
+    if (M->PerilAt == 0.f || bLegacyPeril) PlayPerilCue();
     return true;
+}
+
+void UBattleCombatComponent::PlayPerilCue()
+{
+    if (!Character->bBoss || State != EBattleState::Attacking) return;
+    if (ABattleGameMode* GM = GetWorld()->GetAuthGameMode<ABattleGameMode>()) GM->SetAnnouncement(FText::FromString(TEXT("危")), .8f);
+    if (Data->PerilousSound) UGameplayStatics::PlaySoundAtLocation(this, Data->PerilousSound, Character->GetActorLocation(), .45f);
 }
 
 void UBattleCombatComponent::StopMove(float BlendOut)
@@ -157,6 +168,7 @@ void UBattleCombatComponent::StopMove(float BlendOut)
     ActiveMoveId = NAME_None;
     HitTargets.Reset(); FiredProjectiles.Reset(); PlayedCues.Reset();
     MoveTime = PreviousMoveTime = 0.f;
+    StopScriptTimeline();
 }
 
 void UBattleCombatComponent::BufferAttack()
@@ -197,7 +209,7 @@ bool UBattleCombatComponent::TryHeal()
     if (!CanAct() || Gourds <= 0 || Health >= MaxHealth || !Character->GetCharacterMovement()->IsMovingOnGround()) return false;
     if (!StartMove("Heal")) return false;
     bGuardHeld = false;
-    if (Character->Opponent) Character->Opponent->Brain->OnPlayerHealing();
+    if (!Character->bBoss) SendScriptEvent(TEXT("UseItem"));
     return true;
 }
 
@@ -296,8 +308,6 @@ void UBattleCombatComponent::EmitResult(ABattleCharacter* Attacker, EBattleResul
     Character->PlayFeedback(Result, Location);
     if (Attacker)
     {
-        if (Attacker->bBoss) Attacker->Brain->OnClash(Result, false);
-        if (Character->bBoss) Character->Brain->OnClash(Result, true);
         if (Result == EBattleResult::Deflect || Result == EBattleResult::Hit)
         {
             Character->ApplyHitPause(Result == EBattleResult::Deflect ? .045f : .03f);
@@ -336,7 +346,7 @@ void UBattleCombatComponent::EnterDeathblowReady()
     StartMove("GuardBreak", true);
     SetState(EBattleState::DeathblowReady, Health > 0.f ? DeathblowSeconds : 0.f);
     Character->GetCharacterMovement()->StopMovementImmediately();
-    Character->Brain->ResetBrain();
+    Character->Brain->DiscardPlan();
     if (ABattleGameMode* GM = GetWorld()->GetAuthGameMode<ABattleGameMode>()) GM->SetAnnouncement(FText::FromString(TEXT("忍杀 · 靠近后按左键")), 2.f);
 }
 
@@ -389,6 +399,8 @@ static FBattleBladeSample SampleBlade(const TArray<FBattleBladeSample>& Samples,
 void UBattleCombatComponent::TraceWindow(int32 WindowIndex, float From, float To, const FBattleMove& Move)
 {
     if (Move.Blade.IsEmpty() || To < From) return;
+    const FBattleWindow& Window = Move.Windows[WindowIndex];
+    const EBattleAttack Attack = Window.bOverrideAttack ? Window.Attack : Move.Attack;
     const int32 Serial = AttackSerial;
     const FTransform CurrentMesh = Character->GetMesh()->GetComponentTransform();
     const int32 Steps = FMath::Clamp(FMath::CeilToInt((To-From) * 120.f), 1, 32);
@@ -412,7 +424,9 @@ void UBattleCombatComponent::TraceWindow(int32 WindowIndex, float From, float To
                 ABattleCharacter* Target=Cast<ABattleCharacter>(Hit.GetActor());
                 if (!Target || Target==Character || Target->bBoss==Character->bBoss || HasHitTarget(WindowIndex,Target)) continue;
                 HitTargets.FindOrAdd(WindowIndex).Add(Target);
-                Target->Combat->ReceiveAttack(Character,Move.Attack,Move.Damage,Move.Posture,Hit.ImpactPoint);
+                const int64 AttackKey = ScriptTimelineKey;
+                const EBattleResult Result = Target->Combat->ReceiveAttack(Character,Attack,Move.Damage,Move.Posture,Hit.ImpactPoint);
+                ResolveScriptClash(*Target->Combat, Result, AttackKey, T0);
                 // A clash may start a paired action or a posture break on this attacker.
                 if (AttackSerial!=Serial || State!=EBattleState::Attacking) return;
             }
@@ -420,7 +434,7 @@ void UBattleCombatComponent::TraceWindow(int32 WindowIndex, float From, float To
     }
 }
 
-void UBattleCombatComponent::FireProjectile(const FBattleMove& Move)
+void UBattleCombatComponent::FireProjectile(const FBattleMove& Move, int32 ProjectileIndex)
 {
     ABattleCharacter* Target=Character->Opponent;
     if (!Target || Target->Combat->State==EBattleState::Dead) return;
@@ -428,7 +442,12 @@ void UBattleCombatComponent::FireProjectile(const FBattleMove& Move)
     const FVector Aim=Target->GetActorLocation()+FVector(0,0,10.f);
     FActorSpawnParameters Params; Params.Owner=Character; Params.Instigator=Character; Params.SpawnCollisionHandlingOverride=ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
     if (ABattleProjectile* Projectile=GetWorld()->SpawnActor<ABattleProjectile>(ABattleProjectile::StaticClass(),Spawn,(Aim-Spawn).Rotation(),Params))
-        Projectile->Launch(Character,(Aim-Spawn).GetSafeNormal(),Move.Attack==EBattleAttack::Lightning?EBattleAttack::Lightning:EBattleAttack::Arrow,Move.Damage,Move.Posture);
+    {
+        const EBattleAttack LegacyType = Move.Attack == EBattleAttack::Lightning ? EBattleAttack::Lightning : EBattleAttack::Arrow;
+        const EBattleAttack Type = Move.ProjectileTypes.IsValidIndex(ProjectileIndex) ? Move.ProjectileTypes[ProjectileIndex] : LegacyType;
+        Projectile->Launch(Character,(Aim-Spawn).GetSafeNormal(),Type,Move.Damage,Move.Posture);
+        if (!Character->bBoss) SendScriptEvent(TEXT("Shoot"));
+    }
 }
 
 void UBattleCombatComponent::UpdateMove(float DeltaTime)
@@ -439,8 +458,11 @@ void UBattleCombatComponent::UpdateMove(float DeltaTime)
     PreviousMoveTime=MoveTime;
     MoveTime+=DeltaTime*M->PlayRate;
     const int32 Serial=AttackSerial;
+    AdvanceScriptTimeline(PreviousMoveTime, MoveTime);
+    if (AttackSerial != Serial || ActiveMoveId.IsNone()) return;
     if (State==EBattleState::Attacking)
     {
+        if (PreviousMoveTime < M->PerilAt && MoveTime >= M->PerilAt) PlayPerilCue();
         for (int32 I=0;I<M->Windows.Num();++I)
         {
             const FBattleWindow& W=M->Windows[I];
@@ -448,7 +470,7 @@ void UBattleCombatComponent::UpdateMove(float DeltaTime)
             if (AttackSerial!=Serial || State!=EBattleState::Attacking) return;
         }
         for (int32 I=0;I<M->Projectiles.Num();++I)
-            if (!FiredProjectiles.Contains(I) && MoveTime>=M->Projectiles[I]) { FiredProjectiles.Add(I); FireProjectile(*M); }
+            if (!FiredProjectiles.Contains(I) && MoveTime>=M->Projectiles[I]) { FiredProjectiles.Add(I); FireProjectile(*M, I); }
     }
     if (M->JumpAt>=0.f && !bJumpApplied && MoveTime>=M->JumpAt)
     {
@@ -478,9 +500,12 @@ void UBattleCombatComponent::UpdateMove(float DeltaTime)
 void UBattleCombatComponent::FinishMove()
 {
     const bool bAttack=State==EBattleState::Attacking;
+    const int32 FinishedSerial = AttackSerial;
     StopMove(.12f);
+    if (AttackSerial != FinishedSerial) return;
     State=EBattleState::Free;
     StateEnds=-1.;
+    if (Character->bBoss) Character->Brain->OnScriptMoveFinished(FinishedSerial);
     if (bAttack) { ++CompletedAttacks; LastAttackEnded=GetWorld()->GetTimeSeconds(); }
     if (!Character->bBoss && BufferedUntil>=GetWorld()->GetTimeSeconds()) BufferAttack();
 }

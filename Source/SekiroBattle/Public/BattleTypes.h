@@ -15,7 +15,7 @@ class UStaticMesh;
 UENUM(BlueprintType)
 enum class EBattleState : uint8 { Free, Attacking, Dodging, Healing, Staggered, DeathblowReady, Paired, Dead, Transition, Victory };
 UENUM(BlueprintType)
-enum class EBattleAttack : uint8 { Slash, Thrust, Sweep, Arrow, Lightning };
+enum class EBattleAttack : uint8 { Slash, Thrust, Sweep, Arrow, Lightning, Grab, GuardableGrab };
 UENUM(BlueprintType)
 enum class EBattleResult : uint8 { Miss, Hit, Block, Deflect, Mikiri, JumpAvoid, LightningCatch, Deathblow };
 
@@ -25,6 +25,8 @@ struct FBattleWindow
     GENERATED_BODY()
     UPROPERTY(EditAnywhere, BlueprintReadWrite) float Start = 0.f;
     UPROPERTY(EditAnywhere, BlueprintReadWrite) float End = 0.f;
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool bOverrideAttack = false;
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) EBattleAttack Attack = EBattleAttack::Slash;
 };
 
 USTRUCT(BlueprintType)
@@ -59,6 +61,9 @@ struct FBattleMove
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FBattleBladeSample> Blade;
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FBattleCue> Cues;
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<float> Projectiles;
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<EBattleAttack> ProjectileTypes;
+    // -1 keeps the existing move-type cue. Source moves without a peril marker use -2.
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float PerilAt = -1.f;
     UPROPERTY(EditAnywhere, BlueprintReadWrite) float Damage = 20.f;
     UPROPERTY(EditAnywhere, BlueprintReadWrite) float Posture = 16.f;
     UPROPERTY(EditAnywhere, BlueprintReadWrite) float PlayRate = 1.f;

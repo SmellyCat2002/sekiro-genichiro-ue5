@@ -2,6 +2,7 @@
 #include "BattleCombatComponent.h"
 #include "GenichiroBrainComponent.h"
 #include "BattleGameMode.h"
+#include "UObject/UObjectGlobals.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/SpringArmComponent.h"
 #include "Camera/CameraComponent.h"
@@ -102,6 +103,17 @@ void ABattleCharacter::BeginPlay()
 void ABattleCharacter::ApplyCharacterData(UBattleCharacterData* Data,bool bResetResources)
 {
     if (!Data || !Data->Mesh) return;
+    if ((bBoss || !Data->Patterns.IsEmpty()) && Data->GetOuter() != this)
+    {
+        if (SourceBossData == Data && CharacterData && CharacterData->GetOuter() == this)
+            Data = CharacterData.Get();
+        else
+        {
+            SourceBossData = Data;
+            Data = DuplicateObject<UBattleCharacterData>(Data, this, MakeUniqueObjectName(this, Data->GetClass(), Data->GetFName()));
+            Data->SetFlags(RF_Transient);
+        }
+    }
     CharacterData=Data;
     GetMesh()->SetSkeletalMesh(Data->Mesh);
     GetMesh()->SetRelativeLocation(FVector(0,0,Data->MeshZ));

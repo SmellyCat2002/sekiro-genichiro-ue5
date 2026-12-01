@@ -1,6 +1,7 @@
 #include "BattleProjectile.h"
 #include "BattleCharacter.h"
 #include "BattleCombatComponent.h"
+#include "GenichiroBrainComponent.h"
 #include "Components/SphereComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "GameFramework/ProjectileMovementComponent.h"
@@ -74,6 +75,10 @@ void ABattleProjectile::OnHit(UPrimitiveComponent* HitComponent,AActor* OtherAct
     if (bResolved || !OtherActor || OtherActor==Shooter) return;
     bResolved=true;
     if (ABattleCharacter* Target=Cast<ABattleCharacter>(OtherActor))
-        if (Shooter && Target->bBoss!=Shooter->bBoss) Target->Combat->ReceiveAttack(Shooter,AttackType,Damage,PostureDamage,Hit.ImpactPoint);
+        if (Shooter && Target->bBoss!=Shooter->bBoss)
+        {
+            if (Target->bBoss) Target->Brain->OnScriptEvent(TEXT("ShootImpact"));
+            Target->Combat->ReceiveAttack(Shooter,AttackType,Damage,PostureDamage,Hit.ImpactPoint);
+        }
     Destroy();
 }

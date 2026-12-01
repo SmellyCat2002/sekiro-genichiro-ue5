@@ -86,6 +86,7 @@ public:
     void ClearMoveInput(const FInputActionValue& Value);
 
 private:
+    UPROPERTY(Transient) TObjectPtr<UBattleCharacterData> SourceBossData;
     FVector2D MoveAxes = FVector2D::ZeroVector;
     double AttackPressedTime = -1.;
     double SprintPressedTime = -1.;
